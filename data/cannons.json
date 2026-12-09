@@ -4,7 +4,8 @@
   "bag1": "1 巡目に置くミノ(7 個、または 6 個 + hold)。",
   "route": "1 巡目 + 2 巡目を置いた TST 直前の盤面。tst = TST で T が入るマス(列, 行、行は下から 0)。bag2 = 2 巡目のミノのマスだけ。",
   "mirror": "左右反転(S↔Z、J↔L を入れ替え)。同じ砲として扱う。",
-  "fumen": "v115 のテト譜(盤面だけの 1 ページ)。"
+  "fumen": "v115 のテト譜(盤面だけの 1 ページ)。",
+  "fumen_all": "1 巡目 → 2 巡目の置き方ごとの組み分け → 3 巡目の完走の例 をまとめた複数ページのテト譜(コメントつき)。"
  },
  "cannons": [
   {
@@ -242,7 +243,22 @@
      ],
      "mirror_fumen": "v115@hgi0CeAtAeQ4AeRpg0BeBtAeR4RpCeAthlwhS4Aezh?glwhR4glBewwBtglwhRpglAexwg0BtwhRphlAewwi0JeAgH"
     }
-   ]
+   ],
+   "fumen_all": {
+    "code": "v115@+gzhAeBtCeR4wwBeg0BtAeR4glxwAeg0RpAeilwwAe?h0RpKeAgWLBlvs2AjuDfEToaBClvs2Al0DfETYhBClv1RBT?r78Awp78AwX3JBTpsRASoeRA1gJ+BxXnQB2HMSASUsRASoD?fEVYUzBFr4AAggQ4CeilCeR4BeglRpAeAth0Q4CeRpBtg0G?eAtwhg0HewhIewhIewhJeAAPvEyX3JBEIfRA1Dq9BFooRBU?NuSASoDfEVbN6BFrwRAzB88AwX3JBGFoRA1dcHBBY/TBZ0e?RA1dkRBC4CwBFbUOCFbcRA1dEEBDYPNBXYcRA1AWSBDYHDB?QRsRA1d0KBBYHDBQelRA1dk2AxW88AwXHDBQOHSAVS02AwX?3JBmUHSA1d0KB3XHDBQxCSA1dEEB0XHDBQo+KCFbcRA1dEE?BDYPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2Ax?XnQBkelRA1dkRBxXHDBQEFSAVvD+A2XHDBwSjRASouABZLa?HBQecRA1dk2AyXHDBQGfRA1dE6B1XHDBwhsRASYlHBuy78A?1no2Avno2AUNSjCDoo2AzCoABFrvAAggwDCeiWCexDBegWx?SAeAPhHwDCexSBPgHg0SaglhWAPQagHBeQLAeglwSQaAPQp?RawwRLAewSAewhQpTeAAPfAyX3JBEIfRA1Dq9BF4CwBFbEw?Cze88AwX3JBmUPBAzgh0Heg0Ieg0meAAPgCzX3JBEIfRA1D?q9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AKoo2AlfC6?AZr78AQn88AwXv/AxFhRASYtSASk9tCEoAVBFbcRAVs+UBy?no2APoo2AlfC6AZr78AQS88AwXv/AxFhRASoUSASoDfEypo?9AFbkiCDYHDBQ4A6APx78AwXPNBS+ESA1Dq9BF4CwBFbUOC?8gAtHeBtHeAteeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/V?SBCooRBUNKSAy1TABBoo2AKoo2AlfC6AZr78AQn88AwXv/A?xFhRASYtSASk9tCEoAVBFbcRAVs+UByno2APoo2AlfC6AZr?78AQS88AwXv/AxFhRASoUSASoDfEypo9AFbkiCDYHDBQ4Y9?APx78AwXPNBS+ESA1Dq9BF4CwBFbUEDUhywHewwOeAAPpCz?X3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo?2AKoo2AlfC6AZr78AQn88AwXv/AxFhRASYtSASk9tCEoAVB?FbcRAVs+UByno2APoo2AlfC6AZr78AQS88AwXv/AxFhRASo?USASoDfEypo9AFbkiCDYHDBQ4wABPx78AwXPNBS+ESA1Dq9?BF4CwBFbEwCFbWwCzG88AZAAAAUhRpHeRpOeAAPgCzX3JBE?IfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AKoo?2AlfC6AZr78AQn88AwXv/AxFhRASYtSASk9tCEoAVBFbcRA?Vs+UByno2APoo2AlfC6AZr78AQS88AwXv/AxFhRASoUSASo?DfEypo9AFbkiCDYHDBQ4IEBPx78AwXPNBS+ESA1Dq9BF4Cw?BFbMfCThilGeglQeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV?/VSBCooRBUNKSAy1TABBoo2AKoo2AlfC6AZr78AQn88AwXv?/AxFhRASYtSASk9tCEoAVBFbcRAVs+UByno2APoo2AlfC6A?Zr78AQS88AwXv/AxFhRASoUSASoDfEypo9AFbkiCDYHDBQ4?gHBPx78AwXPNBS+ESA1Dq9BF4CwBFbEVCghzhKeAAPoCzX3?JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2A?Koo2AlfC6AZr78AQn88AwXv/AxFhRASYtSASk9tCEoAVBFb?cRAVs+UByno2APoo2AlfC6AZr78AQS88AwXv/AxFhRASoUS?ASoDfEypo9AFbkiCDYHDBQ44KBPx78AwXPNBS+ESA1Dq9BF?4CwBFb8KCFb2iCDoAVB",
+    "pages": 9,
+    "comments": [
+     "ツクヨミ砲 1 号 1巡目(7 個)",
+     "2巡目(TST 前): 必ず要る: J が最後でない、O が最後でない、I が最後でない、組める並び 1392/5040。パフェ 45.7% / TSDPC 37.3%",
+     "2巡目: TST 後",
+     "3巡目の例(TSD): J → Z → T(TSD) → O → L → I → PC。1/6 手目: J",
+     "3巡目の例(TSD): J → Z → T(TSD) → O → L → I → PC。2/6 手目: Z",
+     "3巡目の例(TSD): J → Z → T(TSD) → O → L → I → PC。3/6 手目: T(TSD)",
+     "3巡目の例(TSD): J → Z → T(TSD) → O → L → I → PC。4/6 手目: O",
+     "3巡目の例(TSD): J → Z → T(TSD) → O → L → I → PC。5/6 手目: L",
+     "3巡目の例(TSD): J → Z → T(TSD) → O → L → I → PC。6/6 手目: I(PC)"
+    ]
+   }
   },
   {
    "name": "ツクヨミ砲 2 号",
@@ -1052,7 +1068,33 @@
      ],
      "mirror_fumen": "v115@egwhGeAtAewhh0R4BeBtAewhg0R4CeAtRpwhg0RpAe?i0RpwhglRpBewwg0R4whglBtAexwR4glwhhlBtAewwilwhJ?eAgH"
     }
-   ]
+   ],
+   "fumen_all": {
+    "code": "v115@vgBtIeBtAewhFeRpAewhCewwBeRpg0whCexwAeR4g0?whCewwAeR4h0JeAgW0Blvs2AjuDfEToaBClvs2Al0DfETYh?BClv1RBTr78AQr78AwX3JBTpsRASoeRA1gJ+BxXnQB2HMSA?SEqRASoDfEVYUzBFbslAFbEVCFbcRA1d8UByXHDBQWFSA1d?0ACDYHDBwXFSA1ds2B5nAVBbgRpEeg0BeRpAewhCeg0Eewh?Bth0EewhAeBtilCewhAeglQ4glGeglR4GehlQ4PeAAPXDyX?3JBEIfRA1Dq9BFoo2ABooRBUNuSASoDfEVbN6BFrwRAzB88?AwX3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbssCFbcRA1?dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk?2AxXnQBkelRA1dkRBxXHDBQEFSAVvD+A2XHDBwSjRASo2KB?YIaHBQecRA1dk2AyXHDBQGfRA1dE6B1XHDBwhsRAS4gHBOx?78A1no2Avno2AUNSjCDoo2Ay/vKBFrvAAbgxSh0CegHBexS?g0CeQpwSDeg0CexS3eAAPFEyX3JBEIfRA1Dq9BFoo2ACooR?BUNuSASoDfEVbN6BFrwRAzB88AwX3JBGFoRA1dcHBBY/TBZ?0eRA1dkRBC4CwBFbssCFbcRA1dEEBDYPNBXYcRA1AWSBDYH?DBQRsRA1d0KBBYHDBQelRA1dk2AxN88AwXHDBQOHSAVS02A?wX3JBmUHSA1d0KB3XHDBQxCSA1dEEB0XHDBQoeRA1jxEB0X?HDBQ0eRA1dkRBCYfGBl7pRA1dMOBzno2AR4REBvfEEBwXHD?BQ4gRA1dE6BxXHDBQGoRA1d8vB3no2A5/3UBFrnRASIaRAS?Y9tCk4HSAS4J6AOo78AVAAAAdghHFeh0HfAAPXDyX3JBEIf?RA1Dq9BFoo2ADooRBUNuSASoDfEVbN6BFrwRAzB88AwX3JB?GFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbssCFbcRA1dEEBDY?PNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2AxXnQ?BkelRA1dkRBxXHDBQEFSAVvD+A2XHDBwSjRASo2KBYIaHBQ?ecRA1dk2AyXHDBQGfRA1dE6B1XHDBwhsRASoILBu178A1no?2Avno2AUNSjCDoo2AWE4UBFrvAAdgh0FehHBeQ4AewSwhFe?RpxhGeQpIewhAPHewhAPQLIeQLPeAAPFEyX3JBEIfRA1Dq9?BFoo2AEooRBUNuSASoDfEVbN6BFrwRAzB88AwX3JBGFoRA1?dcHBBY/TBZ0eRA1dkRBC4CwBFbMfCFbcRA1dEEBDYPNBXYc?RA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2AxN88AwXHDB?QOHSAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1dEEB0XHDBQo?eRA1jxEB0XHDBQ0eRA1dkRBCYfGBl7pRA1dMOBzno2ARBJE?BvfEEBwXHDBQ4gRA1dE6BxXHDBQGoRA1d8vB3no2A5CQ9AF?rnRASIaRASY9tCk4HSAS4REBup78AVAAAAdghHFexhQLIeA?PwhIewhIewhAeRpHeQpAewhGeAtxhPeAAPFEyX3JBEIfRA1?Dq9BFoo2AFooRBUNuSASoDfEVbN6BFrwRAzB88AwX3JBGFo?RA1dcHBBY/TBZ0eRA1dkRBC4CwBFbUOCFbcRA1dEEBDYPNB?XYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2AxW88AwX?HDBQOHSAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1dEEB0XHD?BQoeRA1jxEB0XHDBQ0eRA1dkRBCYfGBl7pRA1dMOBzno2AR?YkRBvfEEBwXHDBQ4gRA1dE6BxXHDBQGoRA1d8vB3no2A5C4?UBFrnRASIaRASY9tCk4HSASI02AOx78AVAAAAlgywIeAtQa?IeQaIeQaAexSHewSAeQaGeAPRaPeAAPlDyX3JBEIfRA1Dq9?BFoo2AGooRBUNuSASoDfEVbN6BFrwRAzB88AwnoRBPYv/Ax?FxsClvs2AwJiSAVs+UBSn88A5no2Alvs2A3HEfETo/AClvs?2AWJ88AwnoRBPYv/AxFxsClvs2AwJiSAVs+UBSe88A5no2A?lvs2A3HEfETo/AClvs2AWJ88AwnoRBPYv/AxFZEDlvs2AwJ?iSAVs+UBSe88A5XHDBQ4gRA1dE6BxXHDBQGoRA1d8vB3no2?A5C4UBFrnRASIaRASY9tCk4HSASI02AOx78AVAAAAlgiHQa?wDBeAPBeBPgHQaxDBPCeBPRawDAPiWwhhWAeg0xSglQLAeA?twhQaAPg0AtwhglRLAexSAPAeAtxhPeAAPjAyX3JBEIfRA1?Dq9BFoo2AG4CwBFbEwCze88AwX3JBmUPBA1gglGeilCeywI?eAtQaIeQaAeAPRaPeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSA?V/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZr78AQe88AY+?T7BFrwRASoDfEypo9AFb8KCFbcRAVs+UByno2AKoo2AlfC6?AZr78AwW88AwXv/AxFhRAS46SASoDfEypo9AFbkiCDYHDBQ?4A6APx78AwXPNBS+ESA1Dq9BF4CwBFbEVCVhywHewwNeAAP?pCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TAB?Boo2AMoo2AlfC6AZr78AQe88AY+T7BFrwRASoDfEypo9AFb?8KCFbcRAVs+UByno2AKoo2AlfC6AZr78AwW88AwXv/AxFhR?AS46SASoDfEypo9AFbkiCDYHDBQ4Y9APx78AwXPNBS+ESA1?Dq9BF4CwBFbEwCFbWwCzG88AZAAAANhzhdeAAPgCzX3JBEI?fRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2?AlfC6AZr78AQe88AY+T7BFrwRASoDfEypo9AFb8KCFbcRAV?s+UByno2AKoo2AlfC6AZr78AwW88AwXv/AxFhRAS46SASoD?fEypo9AFbkiCDYHDBQ4wABPx78AwXPNBS+ESA1Dq9BF4CwB?Fb8KCKhg0Iei0XeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/?VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZr78AQe88AY+T7?BFrwRASoDfEypo9AFb8KCFbcRAVs+UByno2AKoo2AlfC6AZ?r78AwW88AwXv/AxFhRAS46SASoDfEypo9AFbkiCDYHDBQ4I?EBPx78AwXPNBS+ESA1Dq9BF4CwBFbUOCVhRpHeRpNeAAPgC?zX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBo?o2AMoo2AlfC6AZr78AQe88AY+T7BFrwRASoDfEypo9AFb8K?CFbcRAVs+UByno2AKoo2AlfC6AZr78AwW88AwXv/AxFhRAS?46SASoDfEypo9AFbkiCDYHDBQ4gHBPx78AwXPNBS+ESA1Dq?9BF4CwBFbMfCRhBtIeBtQeAAPoCzX3JBEIfRA1Dq9BFYHDB?QxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZr78AQe?88AY+T7BFrwRASoDfEypo9AFb8KCFbcRAVs+UByno2AKoo2?AlfC6AZr78AwW88AwXv/AxFhRAS46SASoDfEypo9AFbkiCD?YHDBQ44KBPx78AwXPNBS+ESA1Dq9BF4CwBFbUEDFb2iCDoA?VBXgglIeglFewhRphlBeBtAewhRpR4CeBtxhR4ilAeRpxhB?tglwwBeRpg0whg0BtxwAeR4g0whi0wwAeR4h0JeAAPyEyX3?JBEIfRA1Dq9BFoo2AHooRBUNuSASoDfEVbN6BFrwRAzB88A?wX3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbssCFbcRA1d?EEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2?ARn88AwXHDBQOHSAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1?dEEB0XHDBQoWOCFbcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRs?RA1d0KBBYHDBQelRA1dk2AxXnQBkelRA1dkRBxXHDBQEFSA?VvD+A2XHDBwSjRASIzAB2mv2AUoDfETYU9Alvs2AEqDfETY?JIBlvs2ABz78AQk9vAzngHBFbMzAFbEwCz203BFbEEBY1pR?AyfAAA1gwSQaGexSCtFeQpwwGewhQpgWGeCPPeAAPFEyX3J?BEIfRA1Dq9BFoo2AIooRBUNuSASoDfEVbN6BFrwRAzB88Aw?X3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbssCFbcRA1dE?EBDYPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2A?Rn88AwXHDBQOHSAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1d?EEB0XHDBQoeRA1jxEB0XHDBQ0eRA1dkRBCYfGBl7pRA1dMO?Bzno2ARb2RBvfEEBwXHDBQ4gRA1dE6BxXHDBQGoRA1d8vB3?no2AY+nABFrnRASIaRASY9tCk4HSASYtRBOx78AVAAAAXgA?tIeAtGeAtQpAtglFeBtAegWGeQpAeCPEeQaAPQLGeBPaeAA?PzEyX3JBEIfRA1Dq9BFoo2AJooRBUNuSASoDfEVbN6BFrwR?AzB88AwX3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbssCF?bcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQel?RA1dk2ARn88AwXHDBQOHSAVS02AwX3JBmUHSA1d0KB3XHDB?QxCSA1dEEB0XHDBQoOfCFbcRA1dEEBDYPNBXYcRA1AWSBDY?HDBQRsRA1d0KBBYHDBQelRA1dk2AxXnQBkelRA1dkRBxXHD?BQEFSAVvD+A2XHDBwSjRASom2AWOaHBQecRA1dk2AyXHDBQ?GfRA1dE6B1XHDBwhsRASYWEBus78A1no2Avno2AUNSjCDoo?2AUEwKBFrvAAXggHHeQ4whFeQaAewhwSQaDeglwhRLRaEew?hAeQLwSSaCewhAeQawhAtGexhAtGeglBtPeAAPyEyX3JBEI?fRA1Dq9BFoo2AKooRBUNuSASoDfEVbN6BFrwRAzB88AwX3J?BGFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbUEDFbcRA1dEEBD?YPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2ARP8?8AwXHDBQOHSAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1dEEB?0XHDBQo+KCFbcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d?0KBBYHDBQelRA1dk2AxXnQBkelRA1dkRBxXHDBQEFSAVvD+?A2XHDBwSjRAS4wAB2mv2AUoDfETYU9Alvs2AEqDfETYJIBl?vs2ABz78AwP7vA0ngHBFbMzAFbEwCz203BFb85AZleRAyfA?AAggwSHexSBtFeglAtQpAtGeAtIeAtgWAPGeRaAPGeQawSA?PPeAAPEEyX3JBEIfRA1Dq9BFoo2ALooRBUNuSASoDfEVbN6?BFrwRAzB88AwX3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBF?bUOCFbcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0KBBYH?DBQelRA1dk2AxW88AwXHDBQOHSAVS02AwX3JBmUHSA1d0KB?3XHDBQxCSA1dEEB0XHDBQoeRA1jxEB0XHDBQ0eRA1dkRBCY?fGBl7pRA1dMOBzno2A38ZzAVYt2Alvs2AQrDfETYp6Alvs2?AEwDfEToyOBFbcHBTVlRAyv78Awm78AQ+T7BQF88AwpIwAx?ngHBVgwhIewhAPHewSAPHeySHewSglyhEegWglHeQpwhglG?eRpAtPeAAPyEyX3JBEIfRA1Dq9BFoo2AMooRBUNuSASoDfE?VbN6BFrwRAzB88AwX3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4?CwBFbUEDFbcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0K?BBYHDBQelRA1dk2ARP88AwXHDBQOHSAVS02AwX3JBmUHSA1?d0KB3XHDBQxCSA1dEEB0XHDBQoOfCFbcRA1dEEBDYPNBXYc?RA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2AxXnQBkelRA?1dkRBxXHDBQEFSAVvD+A2XHDBwSjRAS4ZOBymv2AUoDfETY?U9Alvs2AEqDfETYJIBlvs2ABz78AQk9vAyngHBFbMzAFbEw?Cz203BFbcHBWVlRAyfAAA",
+    "pages": 20,
+    "comments": [
+     "ツクヨミ砲 2 号 1巡目(6 個 + L をホールド)",
+     "2巡目 A(TST 前): 必ず要る: S が最後でない、組める並び 1680/5040。パフェ 25.6% / TSDPC 25.6%",
+     "2巡目 B(TST 前): 必ず要る: S が最後でない、I が最後でない、組める並び 1064/5040。パフェ 95.9% / TSDPC 61.0%",
+     "2巡目 C(TST 前): 必ず要る: S が最後でない、組める並び 1680/5040。パフェ 96.9% / TSDPC 68.9%",
+     "2巡目 D(TST 前): 必ず要る: O が最後でない、I が最後でない、組める並び 1624/5040。パフェ 97.2% / TSDPC 64.1%",
+     "2巡目 E(TST 前): 必ず要る: J が最後でない、O が最後でない、組める並び 1008/5040。パフェ 97.9% / TSDPC 70.6%",
+     "2巡目 F(TST 前): (O→S、O→Z) または (O→S、O→T) または (O→Z、O→T)。パフェ 97.9% / TSDPC 70.6%",
+     "2巡目 F: TST 後",
+     "3巡目の例(TSD): L → T(TSD) → I → J → O → Z → PC。1/6 手目: L",
+     "3巡目の例(TSD): L → T(TSD) → I → J → O → Z → PC。2/6 手目: T(TSD)",
+     "3巡目の例(TSD): L → T(TSD) → I → J → O → Z → PC。3/6 手目: I",
+     "3巡目の例(TSD): L → T(TSD) → I → J → O → Z → PC。4/6 手目: J",
+     "3巡目の例(TSD): L → T(TSD) → I → J → O → Z → PC。5/6 手目: O",
+     "3巡目の例(TSD): L → T(TSD) → I → J → O → Z → PC。6/6 手目: Z(PC)",
+     "2巡目 G(TST 前): 必ず要る: S が最後でない、Z が最後でない、J が最後でない、組める並び 336/5040。パフェ 84.3% / TSDPC 48.6%",
+     "2巡目 H(TST 前): 必ず要る: S が最後でない、Z が最後でない、組める並び 1288/5040。パフェ 84.3% / TSDPC 48.6%",
+     "2巡目 I(TST 前): 必ず要る: S が最後でない、Z が最後でない、O が最後でない、組める並び 1064/5040。パフェ 84.3% / TSDPC 48.6%",
+     "2巡目 J(TST 前): 必ず要る: Z が最後でない、J が最後でない、I が最後でない、組める並び 236/5040。パフェ 53.4% / TSDPC 19.1%",
+     "2巡目 K(TST 前): 必ず要る: J が最後でない、O が最後でない、組める並び 736/5040。パフェ 53.4% / TSDPC 19.1%",
+     "2巡目 L(TST 前): 必ず要る: Z が最後でない、J が最後でない、O が最後でない、組める並び 672/5040。パフェ 84.2% / TSDPC 56.4%"
+    ]
+   }
   },
   {
    "name": "ツクヨミ砲 3 号",
@@ -1376,10 +1418,524 @@
      ],
      "mirror_fumen": "v115@fgQ4BeAtFeR4BtRpBehlwhQ4AtQ4RpCeglwhBtR4il?Aeglwhg0BtQ4glwwBeg0whi0RpxwAeg0zhRpwwAeh0JeAgH"
     }
-   ]
+   ],
+   "fumen_all": {
+    "code": "v115@5gAtHeBtR4DewwAeAtR4glCexwRpilDewwRpzhJeAg?W0Blvs2AjuDfEToaBClvs2Al0DfETYhBClv1RBTr78Aws78?AwX3JBTpsRASoeRA1gJ+BxXnQB2HMSASEqRASoDfEVYUzBF?bslAFbUOCFbcRA1d8UByXHDBQWFSA1d0ACDYHDBwXFSA1ds?2B5nAVBcgQ4IeR4Aeh0BeRpBtQ4Aeg0CeRpAeBtwhg0Aei0?DewhglCeg0DewhglHewhhlReAAPFEyX3JBEIfRA1Dq9BFoo?2ABooRBUNuSASoDfEVbN6BFrwRAzB88AwX3JBGFoRA1dcHB?BY/TBZ0eRA1dkRBC4CwBFbUEDFbcRA1dEEBDYPNBXYcRA1A?WSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2ARS88AwXHDBQOHS?AVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1dEEB0XHDBQoeRA1?jxEB0XHDBQ0eRA1dkRBCYfGBl7pRA1dMOBzno2AyZWEBvfE?EBwXHDBQ4gRA1dE6BxXHDBQGoRA1d8vB3no2AY4f2AFrnRA?SIaRASY9tCk4HSASYNEBOo78AVAAAAcgwDIexDAehHBexSB?PwDAegHCexSAPQpAPQagHAeiHBPBeQaAtg0AeQLwSQaxSww?QaAtAeRLBeilUeAAPjAyX3JBEIfRA1Dq9BFoo2AB4CwBFbE?wCze88AwX3JBmUPBAShywHewwQeAAPpCzX3JBEIfRA1Dq9B?FYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AUooRBUNKSAy1?78AwXv/AxFhRASIiSASoDfEypo9AFbUEDFbcRAVs+UByno2?AMoo2AlfC6AZr78AwN88AwXv/AxFhRAS4WSASoDfEypo9AF?bkiCDYHDBQ4A6APx78AwXPNBS+ESA1Dq9BF4CwBFbEwCFbW?wCzG88AZAAAAMhRpHeRpWeAAPgCzX3JBEIfRA1Dq9BFYHDB?QxLSAV/VSBCooRBUNKSAy1TABBoo2AUooRBUNKSAy178AwX?v/AxFhRASIiSASoDfEypo9AFbUEDFbcRAVs+UByno2AMoo2?AlfC6AZr78AwN88AwXv/AxFhRAS4WSASoDfEypo9AFbkiCD?YHDBQ4Y9APx78AwXPNBS+ESA1Dq9BF4CwBFbMfCLhAtHeBt?HeAtPeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBU?NKSAy1TABBoo2AUooRBUNKSAy178AwXv/AxFhRASIiSASoD?fEypo9AFbUEDFbcRAVs+UByno2AMoo2AlfC6AZr78AwN88A?wXv/AxFhRAS4WSASoDfEypo9AFbkiCDYHDBQ4wABPx78AwX?PNBS+ESA1Dq9BF4CwBFbUEDPhhlIeglIeglJeAAPgCzX3JB?EIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AUo?oRBUNKSAy178AwXv/AxFhRASIiSASoDfEypo9AFbUEDFbcR?AVs+UByno2AMoo2AlfC6AZr78AwN88AwXv/AxFhRAS4WSAS?oDfEypo9AFbkiCDYHDBQ4IEBPx78AwXPNBS+ESA1Dq9BF4C?wBFbEVCHhzhjeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VS?BCooRBUNKSAy1TABBoo2AUooRBUNKSAy178AwXv/AxFhRAS?IiSASoDfEypo9AFbUEDFbcRAVs+UByno2AMoo2AlfC6AZr7?8AwN88AwXv/AxFhRAS4WSASoDfEypo9AFbkiCDYHDBQ4gHB?Px78AwXPNBS+ESA1Dq9BF4CwBFb8KCRhi0Ieg0QeAAPoCzX?3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2?AUooRBUNKSAy178AwXv/AxFhRASIiSASoDfEypo9AFbUEDF?bcRAVs+UByno2AMoo2AlfC6AZr78AwN88AwXv/AxFhRAS4W?SASoDfEypo9AFbkiCDYHDBQ44KBPx78AwXPNBS+ESA1Dq9B?F4CwBFbUOCFb2iCDoAVBkgBtCeh0BeRpBtR4g0CeRpAtR4w?hg0Aei0BtR4whglBewwg0AtR4glwhglAexwRpilwhhlAeww?RpzhJeAAPFEyX3JBEIfRA1Dq9BFoo2ACooRBUNuSASoDfEV?bN6BFrwRAzB88AwX3JBGFoRA1dcHBBY/TBZ0eRA1dkRBC4C?wBFbEVCFbcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0KB?BYHDBQelRA1dk2AxN88AwXHDBQOHSAVS02AwX3JBmUHSA1d?0KB3XHDBQxCSA1dEEB0XHDBQoeRA1jxEB0XHDBQ0eRA1dkR?BCYfGBl7pRA1dMOBzno2AyZWEBvfEEBwXHDBQ4gRA1dE6Bx?XHDBQGoRA1d8vB3no2A58f2AFrnRASIaRASY9tCk4HSASY9?KBO078AVAAAAkgBPCehHBexSBPxDgHCexSAPxDQagHAeiHB?exDQaAtg0AeQLwSQaxSwwg0AtAeRLBeglxwUeAAPjAyX3JB?EIfRA1Dq9BFoo2AC4CwBFbEwCze88AwX3JBmUPBA8gglGei?lneAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKS?Ay1TABBoo2AMoo2AlfC6AZr78AQe88AY+T7BFrwRASoDfEy?po9AFbUOCFbcRAVs+UByno2APoo2AlfC6AZr78AwN88AwXv?/AxFhRAS46SASoDfEypo9AFbkiCDYHDBQ4A6APx78AwXPNB?S+ESA1Dq9BF4CwBFbEVCShywHewwQeAAPpCzX3JBEIfRA1D?q9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6?AZr78AQe88AY+T7BFrwRASoDfEypo9AFbUOCFbcRAVs+UBy?no2APoo2AlfC6AZr78AwN88AwXv/AxFhRAS46SASoDfEypo?9AFbkiCDYHDBQ4Y9APx78AwXPNBS+ESA1Dq9BF4CwBFbEwC?FbWwCzG88AZAAAAHhg0Iei0aeAAPgCzX3JBEIfRA1Dq9BFY?HDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZr78?AQe88AY+T7BFrwRASoDfEypo9AFbUOCFbcRAVs+UByno2AP?oo2AlfC6AZr78AwN88AwXv/AxFhRAS46SASoDfEypo9AFbk?iCDYHDBQ4wABPx78AwXPNBS+ESA1Dq9BF4CwBFbUOCKhRpH?eRpYeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUN?KSAy1TABBoo2AMoo2AlfC6AZr78AQe88AY+T7BFrwRASoDf?Eypo9AFbUOCFbcRAVs+UByno2APoo2AlfC6AZr78AwN88Aw?Xv/AxFhRAS46SASoDfEypo9AFbkiCDYHDBQ4IEBPx78AwXP?NBS+ESA1Dq9BF4CwBFbMfCWhzhUeAAPgCzX3JBEIfRA1Dq9?BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZ?r78AQe88AY+T7BFrwRASoDfEypo9AFbUOCFbcRAVs+UByno?2APoo2AlfC6AZr78AwN88AwXv/AxFhRAS46SASoDfEypo9A?FbkiCDYHDBQ4gHBPx78AwXPNBS+ESA1Dq9BF4CwBFb8KCSh?BtIeBtPeAAPoCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooR?BUNKSAy1TABBoo2AMoo2AlfC6AZr78AQe88AY+T7BFrwRAS?oDfEypo9AFbUOCFbcRAVs+UByno2APoo2AlfC6AZr78AwN8?8AwXv/AxFhRAS46SASoDfEypo9AFbkiCDYHDBQ44KBPx78A?wXPNBS+ESA1Dq9BF4CwBFbUEDFb2iCDoAVBlgQ4BeAth0Be?RpR4Btg0CeRpAtQ4Atwhg0Aei0BtR4whglBewwg0AtR4glw?hglAexwRpilwhhlAewwRpzhJeAAPFEyX3JBEIfRA1Dq9BFo?o2ADooRBUNuSASoDfEVbN6BFrwRAzB88AwX3JBGFoRA1dcH?BBY/TBZ0eRA1dkRBC4CwBFbEVCFbcRA1dEEBDYPNBXYcRA1?AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2AxN88AwXHDBQOH?SAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1dEEB0XHDBQoeRA?1jxEB0XHDBQ0eRA1dkRBCYfGBl7pRA1dMOBzno2AyZWEBvf?EEBwXHDBQ4gRA1dE6BxXHDBQGoRA1d8vB3no2AYB4UBFrnR?ASIaRASY9tCk4HSASonHBOr78AVAAAAlgwDBeAPhHBexSxD?BPgHCexSAPwDAPQagHAeiHAPQpxDQpAtg0AeQLwSQaBeglQ?pAtAeRLBeglwwglUeAAPjAyX3JBEIfRA1Dq9BFoo2AD4CwB?FbEwCze88AwX3JBmUPBAShywHewwQeAAPpCzX3JBEIfRA1D?q9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AUooRBUNKS?Ay178AwXv/AxFhRASIrSASoDfEypo9AFbUEDFbcRAVs+UBy?no2APoo2AlfC6AZr78AQS88AwXv/AxFhRAS4WSASoDfEypo?9AFbkiCDYHDBQ4A6APx78AwXPNBS+ESA1Dq9BF4CwBFbEwC?FbWwCzG88AZAAAAPhR4GeR4UeAAPgCzX3JBEIfRA1Dq9BFY?HDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AUooRBUNKSAy178?AwXv/AxFhRASIrSASoDfEypo9AFbUEDFbcRAVs+UByno2AP?oo2AlfC6AZr78AQS88AwXv/AxFhRAS4WSASoDfEypo9AFbk?iCDYHDBQ4Y9APx78AwXPNBS+ESA1Dq9BF4CwBFbssCLhAtH?eBtHeAtPeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCoo?RBUNKSAy1TABBoo2AUooRBUNKSAy178AwXv/AxFhRASIrSA?SoDfEypo9AFbUEDFbcRAVs+UByno2APoo2AlfC6AZr78AQS?88AwXv/AxFhRAS4WSASoDfEypo9AFbkiCDYHDBQ4wABPx78?AwXPNBS+ESA1Dq9BF4CwBFbUEDHhRpHeRpbeAAPgCzX3JBE?IfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AUoo?RBUNKSAy178AwXv/AxFhRASIrSASoDfEypo9AFbUEDFbcRA?Vs+UByno2APoo2AlfC6AZr78AQS88AwXv/AxFhRAS4WSASo?DfEypo9AFbkiCDYHDBQ4IEBPx78AwXPNBS+ESA1Dq9BF4Cw?BFbMfCMhilGeglXeAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV?/VSBCooRBUNKSAy1TABBoo2AUooRBUNKSAy178AwXv/AxFh?RASIrSASoDfEypo9AFbUEDFbcRAVs+UByno2APoo2AlfC6A?Zr78AQS88AwXv/AxFhRAS4WSASoDfEypo9AFbkiCDYHDBQ4?gHBPx78AwXPNBS+ESA1Dq9BF4CwBFbEVCJhh0Heg0Ieg0Qe?AAPoCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1?TABBoo2AUooRBUNKSAy178AwXv/AxFhRASIrSASoDfEypo9?AFbUEDFbcRAVs+UByno2APoo2AlfC6AZr78AQS88AwXv/Ax?FhRAS4WSASoDfEypo9AFbkiCDYHDBQ44KBPx78AwXPNBS+E?SA1Dq9BF4CwBFbUOCFb2iCDoAVB",
+    "pages": 25,
+    "comments": [
+     "ツクヨミ砲 3 号 1巡目(6 個 + J をホールド)",
+     "2巡目 A(TST 前): 必ず要る: Z が最後でない、L が最後でない、組める並び 2184/5040。パフェ 80.0% / TSDPC 44.0%",
+     "2巡目 A: TST 後",
+     "3巡目の例(TSD): T(TSD) → O → Z → L → I → J → PC。1/6 手目: T(TSD)",
+     "3巡目の例(TSD): T(TSD) → O → Z → L → I → J → PC。2/6 手目: O",
+     "3巡目の例(TSD): T(TSD) → O → Z → L → I → J → PC。3/6 手目: Z",
+     "3巡目の例(TSD): T(TSD) → O → Z → L → I → J → PC。4/6 手目: L",
+     "3巡目の例(TSD): T(TSD) → O → Z → L → I → J → PC。5/6 手目: I",
+     "3巡目の例(TSD): T(TSD) → O → Z → L → I → J → PC。6/6 手目: J(PC)",
+     "2巡目 B(TST 前): 必ず要る: L が最後でない、I が最後でない、組める並び 2184/5040。パフェ 93.0% / TSDPC 46.8%",
+     "2巡目 B: TST 後",
+     "3巡目の例(TSD): L → T(TSD) → J → O → I → Z → PC。1/6 手目: L",
+     "3巡目の例(TSD): L → T(TSD) → J → O → I → Z → PC。2/6 手目: T(TSD)",
+     "3巡目の例(TSD): L → T(TSD) → J → O → I → Z → PC。3/6 手目: J",
+     "3巡目の例(TSD): L → T(TSD) → J → O → I → Z → PC。4/6 手目: O",
+     "3巡目の例(TSD): L → T(TSD) → J → O → I → Z → PC。5/6 手目: I",
+     "3巡目の例(TSD): L → T(TSD) → J → O → I → Z → PC。6/6 手目: Z(PC)",
+     "2巡目 C(TST 前): 必ず要る: L が最後でない、I が最後でない、組める並び 2184/5040。パフェ 86.9% / TSDPC 55.2%",
+     "2巡目 C: TST 後",
+     "3巡目の例(TSD): T(TSD) → S → Z → O → L → J → PC。1/6 手目: T(TSD)",
+     "3巡目の例(TSD): T(TSD) → S → Z → O → L → J → PC。2/6 手目: S",
+     "3巡目の例(TSD): T(TSD) → S → Z → O → L → J → PC。3/6 手目: Z",
+     "3巡目の例(TSD): T(TSD) → S → Z → O → L → J → PC。4/6 手目: O",
+     "3巡目の例(TSD): T(TSD) → S → Z → O → L → J → PC。5/6 手目: L",
+     "3巡目の例(TSD): T(TSD) → S → Z → O → L → J → PC。6/6 手目: J(PC)"
+    ]
+   }
   },
   {
    "name": "ツクヨミ砲 4 号",
+   "id": "g_0_13863",
+   "bag1_pieces": 7,
+   "hold": null,
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "........Z.",
+     "I..JJJ.ZZ.",
+     "I...TJ.ZSS",
+     "I..TTOOSSL",
+     "I...TOOLLL"
+    ],
+    "fumen": "v115@7gAtAewhBei0AeBtAewhCewwg0AeAtR4whBexwRpR4?glwhCewwRpilJeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     ".S........",
+     ".SS.LLL..I",
+     "ZZS.LT...I",
+     "JZZOOTT..I",
+     "JJJOOT...I"
+    ],
+    "fumen": "v115@0gQ4IeR4AeilBewhBtQ4AeglwwCewhg0BtRpxwBewh?i0RpwwCewhJeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "L",
+     "cells": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       9,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       5,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       7,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       8,
+       4
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       5,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       5,
+       3
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "-",
+     "bag2_orders_reaching_tst_of_5040": 1064,
+     "rows": [
+      "..........",
+      ".OO...Z..I",
+      "SOO..ZZ..I",
+      "SS...ZJJZI",
+      "IS.JJJJZZI",
+      "IL..TJJZSS",
+      "IL.TTOOSSL",
+      "ILL.TOOLLL"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".OO...Z..I",
+      "SOO..ZZ..I",
+      "SS...ZJJ.I",
+      ".S....J..I",
+      ".L....J...",
+      ".L........",
+      ".LL......."
+     ],
+     "tst": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "fumen": "v115@ggRpCeAtBewhQ4RpBeBtBewhR4CeAth0AtxhQ4Aej0?BtxhglBewwh0AtR4whglAexwRpR4glwhhlAewwRpilJeAgH",
+     "mirror_rows": [
+      "..........",
+      "I..S...OO.",
+      "I..SS..OOZ",
+      "ISLLS...ZZ",
+      "ISSLLLL.ZI",
+      "ZZSLLT..JI",
+      "JZZOOTT.JI",
+      "JJJOOT.JJI"
+     ],
+     "mirror_fumen": "v115@fgwhBeQ4CeRpAewhBeR4BeRpAtwhQ4hlQ4CeBtwhR4?jlAeAtwhBtQ4hlwwBeg0whg0BtRpxwAeg0whi0RpwwAeh0w?hJeAgH"
+    }
+   ],
+   "fumen_all": {
+    "code": "v115@7gAtAewhBei0AeBtAewhCewwg0AeAtR4whBexwRpR4?glwhCewwRpilJeAgWLBlvs2AjuDfEToaBClvs2Al0DfETYh?BClv1RBTr78AQu78AwX3JBTpsRASoeRA1gJ+BxXnQB2HMSA?SUsRASoDfEVYUzBFr4AAggRpCeAtBewhQ4RpBeBtBewhR4C?eAth0AewhAeQ4Deg0BewhAeglDeg0DeglIehlQeAAPvEyX3?JBEIfRA1Dq9BFooRBUNuSASoDfEVbN6BFrwRAzB88AwX3JB?GFoRA1dcHBBY/TBZ0eRA1dkRBC4CwBFbssCFbcRA1dEEBDY?PNBXYcRA1AWSBDYHDBQRsRA1d0KBBYHDBQelRA1dk2ARP88?AwXHDBQOHSAVS02AwX3JBmUHSA1d0KB3XHDBQxCSA1dEEB0?XHDBQoGVCFbcRA1dEEBDYPNBXYcRA1AWSBDYHDBQRsRA1d0?KBBYHDBQelRA1dk2AxXnQBkelRA1dkRBxXHDBQEFSAVvD+A?2XHDBwSjRASom2AWOaHBQecRA1dk2AyXHDBQGfRA1dE6B1X?HDBwhsRAS4h9AOo78A1no2Avno2AUNSjCDoo2AzCYHBFrvA?AggxSCeAPBeQawDxSBeBPBeQaxDCeAPhHAPRaAPQpiHgWBP?Aeg0whQpAeQLhWAPwDgHg0wwAeRLwhQpQawSQaTeAAPfAyX?3JBEIfRA1Dq9BF4CwBFbEwCze88AwX3JBmUPBAzgilGeglw?eAAPgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy?1TABBoo2AMoo2AlfC6AZr78AwW88AwXv/AxFhRASYtSASk9?tCEoAVBFbcRAVs+UByno2AJoo2AlfC6AZr78AQn88AwXv/A?xFhRAS4WSASoDfEypo9AFbkiCDYHDBQ4A6APx78AwXPNBS+?ESA1Dq9BF4CwBFbEVCEhRpHeRpeeAAPgCzX3JBEIfRA1Dq9?BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZ?r78AwW88AwXv/AxFhRASYtSASk9tCEoAVBFbcRAVs+UByno?2AJoo2AlfC6AZr78AQn88AwXv/AxFhRAS4WSASoDfEypo9A?FbkiCDYHDBQ4Y9APx78AwXPNBS+ESA1Dq9BF4CwBFbMfCTh?ywHewwPeAAPpCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooR?BUNKSAy1TABBoo2AMoo2AlfC6AZr78AwW88AwXv/AxFhRAS?YtSASk9tCEoAVBFbcRAVs+UByno2AJoo2AlfC6AZr78AQn8?8AwXv/AxFhRAS4WSASoDfEypo9AFbkiCDYHDBQ4wABPx78A?wXPNBS+ESA1Dq9BF4CwBFbEwCFbWwCzG88AZAAAANhzhdeA?APgCzX3JBEIfRA1Dq9BFYHDBQxLSAV/VSBCooRBUNKSAy1T?ABBoo2AMoo2AlfC6AZr78AwW88AwXv/AxFhRASYtSASk9tC?EoAVBFbcRAVs+UByno2AJoo2AlfC6AZr78AQn88AwXv/AxF?hRAS4WSASoDfEypo9AFbkiCDYHDBQ4IEBPx78AwXPNBS+ES?A1Dq9BF4CwBFb8KCMhAtHeBtHeAtOeAAPgCzX3JBEIfRA1D?q9BFYHDBQxLSAV/VSBCooRBUNKSAy1TABBoo2AMoo2AlfC6?AZr78AwW88AwXv/AxFhRASYtSASk9tCEoAVBFbcRAVs+UBy?no2AJoo2AlfC6AZr78AQn88AwXv/AxFhRAS4WSASoDfEypo?9AFbkiCDYHDBQ4gHBPx78AwXPNBS+ESA1Dq9BF4CwBFbUED?Khh0Heg0Ieg0PeAAPoCzX3JBEIfRA1Dq9BFYHDBQxLSAV/V?SBCooRBUNKSAy1TABBoo2AMoo2AlfC6AZr78AwW88AwXv/A?xFhRASYtSASk9tCEoAVBFbcRAVs+UByno2AJoo2AlfC6AZr?78AQn88AwXv/AxFhRAS4WSASoDfEypo9AFbkiCDYHDBQ44K?BPx78AwXPNBS+ESA1Dq9BF4CwBFbUOCFb2iCDoAVB",
+    "pages": 9,
+    "comments": [
+     "ツクヨミ砲 4 号 1巡目(7 個)",
+     "2巡目(TST 前): 必ず要る: S が最後でない、J が最後でない、L が最後でない、組める並び 1064/5040。パフェ 62.0% / TSDPC 37.5%",
+     "2巡目: TST 後",
+     "3巡目の例(TSD): L → O → T(TSD) → I → Z → J → PC。1/6 手目: L",
+     "3巡目の例(TSD): L → O → T(TSD) → I → Z → J → PC。2/6 手目: O",
+     "3巡目の例(TSD): L → O → T(TSD) → I → Z → J → PC。3/6 手目: T(TSD)",
+     "3巡目の例(TSD): L → O → T(TSD) → I → Z → J → PC。4/6 手目: I",
+     "3巡目の例(TSD): L → O → T(TSD) → I → Z → J → PC。5/6 手目: Z",
+     "3巡目の例(TSD): L → O → T(TSD) → I → Z → J → PC。6/6 手目: J(PC)"
+    ]
+   }
+  },
+  {
+   "name": "追加の候補(名前未定)",
+   "id": "g_0_9466",
+   "bag1_pieces": 6,
+   "hold": "L",
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     ".......I..",
+     ".......I.Z",
+     ".......IZZ",
+     "....T..IZJ",
+     "..OOTT.SSJ",
+     "..OOT.SSJJ"
+    ],
+    "fumen": "v115@wgwhIewhAeAtGewhBtDewwBewhAtg0BeRpxwAeR4g0?BeRpwwAeR4h0JeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..I.......",
+     "S.I.......",
+     "SSI.......",
+     "LSI..T....",
+     "LZZ.TTOO..",
+     "LLZZ.TOO.."
+    ],
+    "fumen": "v115@rgwhGeQ4AewhGeR4whGeglQ4whBewwDeglBtAexwRp?BehlBtAewwRpLeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "O",
+     "cells": [
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       9,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       7,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       7,
+       5
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       3
+      ],
+      [
+       9,
+       4
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "-",
+     "bag2_orders_reaching_tst_of_5040": 848,
+     "rows": [
+      "..........",
+      "......LLLZ",
+      "..OO..LIZZ",
+      "ISOO...IZZ",
+      "ISSLLL.IZZ",
+      "IJSLT..IZJ",
+      "IJOOTT.SSJ",
+      "JJOOT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......LLLZ",
+      "..OO..L.ZZ",
+      "ISOO....Z.",
+      "ISSLLL....",
+      "IJSL......",
+      "IJ........",
+      "JJ........"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgilAtBeRpBeglwhBtwhQ4RpCewhBtwhR4ilAewhBt?whg0Q4glwwBewhAtg0whg0RpxwAeR4i0RpwwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      "SJJJ......",
+      "SSIJ..OO..",
+      "SSI...OOZI",
+      "SSI.JJJZZI",
+      "LSI..TJZLI",
+      "LZZ.TTOOLI",
+      "LLZZ.TOOLL"
+     ],
+     "mirror_fumen": "v115@fgQ4i0FeR4whg0BeRpBeR4whCeRpAtwhR4whAei0Bt?whglQ4whBewwg0AtglwhglBtAexwRpglwhhlBtAewwRphlJ?eAgH"
+    }
+   ],
+   "fumen_all": {
+    "code": "v115@wgwhIewhAeAtGewhBtDewwBewhAtg0BeRpxwAeR4g0?BeRpwwAeR4h0JeAgWyAxX3JBEIfRA1Dq9BFooRBMYHDBwFh?RA1dE6BCYHDBQpHSA1dc9BCYHDBwExRAylAAAlgilAtBeRp?BeglAeBtwhQ4RpDeAtAewhR4ilDewhg0Q4glFewhg0Heh0R?eAAPcAyX3JBEIfRA1Dq9BFooRBUNuSA1AJEBEoAVBlgiWAP?BexSBegWQaBPQawDxSCeQaBPQaxDiWglwhgWAeQagHAPwhQ?LAeglBegWAewhBeRLAegHwSgWTeAAPJAUNuSA1AWSBjAAAA?1gAtHeBtHeAtleAAPhAzX3JBEIfRA1Dq9BFoo2AxXPNBS+E?SA1Dq9BFoo2A6AAAAVhywHewwNeAAPnAzX3JBEIfRA1Dq9B?Foo2AyXPNBS+ESA1Dq9BFoo2AUoo2AUNSBAVhRpHeRpNeAA?PhAzX3JBEIfRA1Dq9BFoo2AzXPNBS+ESA1Dq9BFoo2AvAAA?AKhilGeglZeAAPhAzX3JBEIfRA1Dq9BFoo2A0XPNBS+ESA1?Dq9BFoo2AsAAAANhzhdeAAPhAzX3JBEIfRA1Dq9BFoo2A1X?PNBS+ESA1Dq9BFoo2ApAAAAHhh0Heg0Ieg0SeAAPmAzX3JB?EIfRA1Dq9BFoo2A2XPNBS+ESA1Dq9BFoo2AKoo2AQ1AAA",
+    "pages": 9,
+    "comments": [
+     "1巡目(Lをホールド)",
+     "2巡目(TST前)",
+     "TST後",
+     "3巡目 1手目 Z",
+     "3巡目 2手目 T TSD",
+     "3巡目 3手目 O",
+     "3巡目 4手目 L",
+     "3巡目 5手目 I",
+     "3巡目 6手目 J PC"
+    ]
+   }
+  },
+  {
+   "name": "既出: Aitch Stacking と一致(旧 4 号)",
    "id": "g_0_11278",
    "bag1_pieces": 6,
    "hold": "L",
@@ -2185,459 +2741,6 @@
       "LL.TZIIIIS"
      ],
      "mirror_fumen": "v115@egAtHeBth0BeQ4AeRpAtwhg0CeR4Rpglwhg0Aei0Q4?ilwhglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeA?gH"
-    }
-   ]
-  },
-  {
-   "name": "ツクヨミ砲 5 号",
-   "id": "g_0_13863",
-   "bag1_pieces": 7,
-   "hold": null,
-   "bag1": {
-    "rows": [
-     "..........",
-     "..........",
-     "..........",
-     "........Z.",
-     "I..JJJ.ZZ.",
-     "I...TJ.ZSS",
-     "I..TTOOSSL",
-     "I...TOOLLL"
-    ],
-    "fumen": "v115@7gAtAewhBei0AeBtAewhCewwg0AeAtR4whBexwRpR4?glwhCewwRpilJeAgH"
-   },
-   "bag1_mirror": {
-    "rows": [
-     "..........",
-     "..........",
-     "..........",
-     ".S........",
-     ".SS.LLL..I",
-     "ZZS.LT...I",
-     "JZZOOTT..I",
-     "JJJOOT...I"
-    ],
-    "fumen": "v115@0gQ4IeR4AeilBewhBtQ4AeglwwCewhg0BtRpxwBewh?i0RpwwCewhJeAgH"
-   },
-   "bag1_pieces_list": [
-    {
-     "p": "L",
-     "cells": [
-      [
-       7,
-       0
-      ],
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       9,
-       1
-      ]
-     ]
-    },
-    {
-     "p": "O",
-     "cells": [
-      [
-       5,
-       0
-      ],
-      [
-       6,
-       0
-      ],
-      [
-       5,
-       1
-      ],
-      [
-       6,
-       1
-      ]
-     ]
-    },
-    {
-     "p": "T",
-     "cells": [
-      [
-       4,
-       0
-      ],
-      [
-       3,
-       1
-      ],
-      [
-       4,
-       1
-      ],
-      [
-       4,
-       2
-      ]
-     ]
-    },
-    {
-     "p": "I",
-     "cells": [
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       1
-      ],
-      [
-       0,
-       2
-      ],
-      [
-       0,
-       3
-      ]
-     ]
-    },
-    {
-     "p": "S",
-     "cells": [
-      [
-       7,
-       1
-      ],
-      [
-       8,
-       1
-      ],
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ]
-     ]
-    },
-    {
-     "p": "Z",
-     "cells": [
-      [
-       7,
-       2
-      ],
-      [
-       7,
-       3
-      ],
-      [
-       8,
-       3
-      ],
-      [
-       8,
-       4
-      ]
-     ]
-    },
-    {
-     "p": "J",
-     "cells": [
-      [
-       5,
-       2
-      ],
-      [
-       3,
-       3
-      ],
-      [
-       4,
-       3
-      ],
-      [
-       5,
-       3
-      ]
-     ]
-    }
-   ],
-   "routes": [
-    {
-     "label": "-",
-     "bag2_orders_reaching_tst_of_5040": 1064,
-     "rows": [
-      "..........",
-      ".OO...Z..I",
-      "SOO..ZZ..I",
-      "SS...ZJJZI",
-      "IS.JJJJZZI",
-      "IL..TJJZSS",
-      "IL.TTOOSSL",
-      "ILL.TOOLLL"
-     ],
-     "bag2_rows": [
-      "..........",
-      ".OO...Z..I",
-      "SOO..ZZ..I",
-      "SS...ZJJ.I",
-      ".S....J..I",
-      ".L....J...",
-      ".L........",
-      ".LL......."
-     ],
-     "tst": [
-      [
-       2,
-       1
-      ],
-      [
-       2,
-       2
-      ],
-      [
-       3,
-       2
-      ],
-      [
-       2,
-       3
-      ]
-     ],
-     "fumen": "v115@ggRpCeAtBewhQ4RpBeBtBewhR4CeAth0AtxhQ4Aej0?BtxhglBewwh0AtR4whglAexwRpR4glwhhlAewwRpilJeAgH",
-     "mirror_rows": [
-      "..........",
-      "I..S...OO.",
-      "I..SS..OOZ",
-      "ISLLS...ZZ",
-      "ISSLLLL.ZI",
-      "ZZSLLT..JI",
-      "JZZOOTT.JI",
-      "JJJOOT.JJI"
-     ],
-     "mirror_fumen": "v115@fgwhBeQ4CeRpAewhBeR4BeRpAtwhQ4hlQ4CeBtwhR4?jlAeAtwhBtQ4hlwwBeg0whg0BtRpxwAeg0whi0RpwwAeh0w?hJeAgH"
-    }
-   ]
-  },
-  {
-   "name": "追加の候補(名前未定)",
-   "id": "g_0_9466",
-   "bag1_pieces": 6,
-   "hold": "L",
-   "bag1": {
-    "rows": [
-     "..........",
-     "..........",
-     ".......I..",
-     ".......I.Z",
-     ".......IZZ",
-     "....T..IZJ",
-     "..OOTT.SSJ",
-     "..OOT.SSJJ"
-    ],
-    "fumen": "v115@wgwhIewhAeAtGewhBtDewwBewhAtg0BeRpxwAeR4g0?BeRpwwAeR4h0JeAgH"
-   },
-   "bag1_mirror": {
-    "rows": [
-     "..........",
-     "..........",
-     "..I.......",
-     "S.I.......",
-     "SSI.......",
-     "LSI..T....",
-     "LZZ.TTOO..",
-     "LLZZ.TOO.."
-    ],
-    "fumen": "v115@rgwhGeQ4AewhGeR4whGeglQ4whBewwDeglBtAexwRp?BehlBtAewwRpLeAgH"
-   },
-   "bag1_pieces_list": [
-    {
-     "p": "O",
-     "cells": [
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       0
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       3,
-       1
-      ]
-     ]
-    },
-    {
-     "p": "T",
-     "cells": [
-      [
-       4,
-       0
-      ],
-      [
-       4,
-       1
-      ],
-      [
-       5,
-       1
-      ],
-      [
-       4,
-       2
-      ]
-     ]
-    },
-    {
-     "p": "S",
-     "cells": [
-      [
-       6,
-       0
-      ],
-      [
-       7,
-       0
-      ],
-      [
-       7,
-       1
-      ],
-      [
-       8,
-       1
-      ]
-     ]
-    },
-    {
-     "p": "J",
-     "cells": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       9,
-       2
-      ]
-     ]
-    },
-    {
-     "p": "I",
-     "cells": [
-      [
-       7,
-       2
-      ],
-      [
-       7,
-       3
-      ],
-      [
-       7,
-       4
-      ],
-      [
-       7,
-       5
-      ]
-     ]
-    },
-    {
-     "p": "Z",
-     "cells": [
-      [
-       8,
-       2
-      ],
-      [
-       8,
-       3
-      ],
-      [
-       9,
-       3
-      ],
-      [
-       9,
-       4
-      ]
-     ]
-    }
-   ],
-   "routes": [
-    {
-     "label": "-",
-     "bag2_orders_reaching_tst_of_5040": 848,
-     "rows": [
-      "..........",
-      "......LLLZ",
-      "..OO..LIZZ",
-      "ISOO...IZZ",
-      "ISSLLL.IZZ",
-      "IJSLT..IZJ",
-      "IJOOTT.SSJ",
-      "JJOOT.SSJJ"
-     ],
-     "bag2_rows": [
-      "..........",
-      "......LLLZ",
-      "..OO..L.ZZ",
-      "ISOO....Z.",
-      "ISSLLL....",
-      "IJSL......",
-      "IJ........",
-      "JJ........"
-     ],
-     "tst": [
-      [
-       6,
-       1
-      ],
-      [
-       5,
-       2
-      ],
-      [
-       6,
-       2
-      ],
-      [
-       6,
-       3
-      ]
-     ],
-     "fumen": "v115@lgilAtBeRpBeglwhBtwhQ4RpCewhBtwhR4ilAewhBt?whg0Q4glwwBewhAtg0whg0RpxwAeR4i0RpwwAeR4h0JeAgH",
-     "mirror_rows": [
-      "..........",
-      "SJJJ......",
-      "SSIJ..OO..",
-      "SSI...OOZI",
-      "SSI.JJJZZI",
-      "LSI..TJZLI",
-      "LZZ.TTOOLI",
-      "LLZZ.TOOLL"
-     ],
-     "mirror_fumen": "v115@fgQ4i0FeR4whg0BeRpBeR4whCeRpAtwhR4whAei0Bt?whglQ4whBewwg0AtglwhglBtAexwRpglwhhlBtAewwRphlJ?eAgH"
     }
    ]
   },
