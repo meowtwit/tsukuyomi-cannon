@@ -1,0 +1,4847 @@
+{
+ "format": {
+  "rows": "盤面は上から下の順の 8 行、各行 10 文字(左端が 1 列目)。文字はミノの種類 I O T S Z J L、空きは \".\"。",
+  "bag1": "1 巡目に置くミノ(7 個、または 6 個 + hold)。",
+  "route": "1 巡目 + 2 巡目を置いた TST 直前の盤面。tst = TST で T が入るマス(列, 行、行は下から 0)。bag2 = 2 巡目のミノのマスだけ。",
+  "mirror": "左右反転(S↔Z、J↔L を入れ替え)。同じ砲として扱う。",
+  "fumen": "v115 のテト譜(盤面だけの 1 ページ)。"
+ },
+ "cannons": [
+  {
+   "name": "ツクヨミ砲 1 号",
+   "id": "g_0_10858",
+   "bag1_pieces": 7,
+   "hold": null,
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     ".IIII.ZZ..",
+     ".SST..JZZ.",
+     "SSLTT.JOO.",
+     "LLLT.JJOO."
+    ],
+    "fumen": "v115@+gzhAeBtCeR4wwBeg0BtAeR4glxwAeg0RpAeilwwAe?h0RpKeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     "..SS.IIII.",
+     ".SSL..TZZ.",
+     ".OOL.TTJZZ",
+     ".OOLL.TJJJ"
+    ],
+    "fumen": "v115@/gR4AezhBeR4glBewwBtBeRpglAexwg0BtAeRphlAe?wwi0JeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "O",
+     "cells": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       5,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       6,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "L",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       7,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       3
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "-",
+     "bag2_orders_reaching_tst_of_5040": 1392,
+     "rows": [
+      "..........",
+      ".S...LLL..",
+      ".SS..LOO.Z",
+      "JJS...OOZZ",
+      "JIIII.ZZZI",
+      "JSST..JZZI",
+      "SSLTT.JOOI",
+      "LLLT.JJOOI"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".S...LLL..",
+      ".SS..LOO.Z",
+      "JJS...OOZZ",
+      "J.......ZI",
+      "J........I",
+      ".........I",
+      ".........I"
+     ],
+     "tst": [
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "fumen": "v115@ggQ4CeilCeR4BeglRpAeAth0Q4CeRpBtg0zhAeCtwh?g0R4wwBeg0BtwhR4glxwAeg0RpwhilwwAeh0RpwhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "..JJJ...Z.",
+      "S.OOJ..ZZ.",
+      "SSOO...ZLL",
+      "ISSS.IIIIL",
+      "ISSL..TZZL",
+      "IOOL.TTJZZ",
+      "IOOLL.TJJJ"
+     ],
+     "mirror_fumen": "v115@hgi0CeAtAeQ4AeRpg0BeBtAeR4RpCeAthlwhS4Aezh?glwhR4glBewwBtglwhRpglAexwg0BtwhRphlAewwi0JeAgH"
+    }
+   ]
+  },
+  {
+   "name": "ツクヨミ砲 2 号",
+   "id": "h_42_149",
+   "bag1_pieces": 6,
+   "hold": "L",
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "......ZZ..",
+     ".......ZZ.",
+     "I......OO.",
+     "I...T..OOJ",
+     "I...TT.SSJ",
+     "I...T.SSJJ"
+    ],
+    "fumen": "v115@vgBtIeBtAewhFeRpAewhCewwBeRpg0whCexwAeR4g0?whCewwAeR4h0JeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..SS......",
+     ".SS.......",
+     ".OO......I",
+     "LOO..T...I",
+     "LZZ.TT...I",
+     "LLZZ.T...I"
+    ],
+    "fumen": "v115@rgR4GeR4HeRpFewhglRpBewwCewhglBtAexwCewhhl?BtAewwCewhJeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "I",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       9,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       8,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       7,
+       4
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       7,
+       5
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "A",
+     "bag2_orders_reaching_tst_of_5040": 1680,
+     "rows": [
+      "......OO..",
+      "...J..OO.I",
+      "...J..ZZ.I",
+      "ZZJJ...ZZI",
+      "IZZLLL.OOI",
+      "ILSLT..OOJ",
+      "ILSSTT.SSJ",
+      "ILLST.SSJJ"
+     ],
+     "bag2_rows": [
+      "......OO..",
+      "...J..OO.I",
+      "...J.....I",
+      "ZZJJ.....I",
+      ".ZZLLL...I",
+      ".LSL......",
+      ".LSS......",
+      ".LLS......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@bgRpEeg0BeRpAewhCeg0BeBtAewhBth0CeBtxhBtil?AeRpxhglQ4glwwBeRpg0whglR4xwAeR4g0whhlQ4wwAeR4h?0JeAgH",
+     "mirror_rows": [
+      "..OO......",
+      "I.OO..L...",
+      "I.SS..L...",
+      "ISS...LLSS",
+      "IOO.JJJSSI",
+      "LOO..TJZJI",
+      "LZZ.TTZZJI",
+      "LLZZ.TZJJI"
+     ],
+     "mirror_fumen": "v115@XgRpFewhAeRpBeglCewhAeR4BeglCewhR4CehlR4wh?RpAei0R4whglRpBewwg0Atg0whglBtAexwBtg0whhlBtAew?wAth0whJeAgH"
+    },
+    {
+     "label": "B",
+     "bag2_orders_reaching_tst_of_5040": 1064,
+     "rows": [
+      "........JJ",
+      "........JI",
+      "..OO..ZZJI",
+      "ZZOO...ZZI",
+      "IZZLLL.OOI",
+      "ILSLT..OOJ",
+      "ILSSTT.SSJ",
+      "ILLST.SSJJ"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "........JI",
+      "..OO....JI",
+      "ZZOO.....I",
+      ".ZZLLL...I",
+      ".LSL......",
+      ".LSS......",
+      ".LLS......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0Heg0whBeRpBeBtg0whBtRpCeBtxhBtilAeRpxh?glQ4glwwBeRpg0whglR4xwAeR4g0whhlQ4wwAeR4h0JeAgH",
+     "mirror_rows": [
+      "LL........",
+      "IL........",
+      "ILSS..OO..",
+      "ISS...OOSS",
+      "IOO.JJJSSI",
+      "LOO..TJZJI",
+      "LZZ.TTZZJI",
+      "LLZZ.TZJJI"
+     ],
+     "mirror_fumen": "v115@VghlHewhglHewhglR4BeRpBewhR4CeRpR4whRpAei0?R4whglRpBewwg0Atg0whglBtAexwBtg0whhlBtAewwAth0w?hJeAgH"
+    },
+    {
+     "label": "C",
+     "bag2_orders_reaching_tst_of_5040": 1680,
+     "rows": [
+      "..........",
+      "......JJJI",
+      "..OO..ZZJI",
+      "ZZOO...ZZI",
+      "IZZLLL.OOI",
+      "ILSLT..OOJ",
+      "ILSSTT.SSJ",
+      "ILLST.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......JJJI",
+      "..OO....JI",
+      "ZZOO.....I",
+      ".ZZLLL...I",
+      ".LSL......",
+      ".LSS......",
+      ".LLS......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgi0whBeRpBeBtg0whBtRpCeBtxhBtilAeRpxhglQ4?glwwBeRpg0whglR4xwAeR4g0whhlQ4wwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      "ILLL......",
+      "ILSS..OO..",
+      "ISS...OOSS",
+      "IOO.JJJSSI",
+      "LOO..TJZJI",
+      "LZZ.TTZZJI",
+      "LLZZ.TZJJI"
+     ],
+     "mirror_fumen": "v115@fgwhilFewhglR4BeRpBewhR4CeRpR4whRpAei0R4wh?glRpBewwg0Atg0whglBtAexwBtg0whhlBtAewwAth0whJeA?gH"
+    },
+    {
+     "label": "D",
+     "bag2_orders_reaching_tst_of_5040": 1624,
+     "rows": [
+      "........JJ",
+      "........JI",
+      "S..Z..ZZJI",
+      "SSZZ...ZZI",
+      "ISZLLL.OOI",
+      "IOOLT..OOJ",
+      "IOOLTT.SSJ",
+      "ILLLT.SSJJ"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "........JI",
+      "S..Z....JI",
+      "SSZZ.....I",
+      ".SZLLL...I",
+      ".OOL......",
+      ".OOL......",
+      ".LLL......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0Heg0whQ4BeAtBeBtg0whR4BtCeBtxhQ4AtilAe?RpxhRpglwwBeRpg0whRpglxwAeR4g0whilwwAeR4h0JeAgH",
+     "mirror_rows": [
+      "LL........",
+      "IL........",
+      "ILSS..S..Z",
+      "ISS...SSZZ",
+      "IOO.JJJSZI",
+      "LOO..TJOOI",
+      "LZZ.TTJOOI",
+      "LLZZ.TJJJI"
+     ],
+     "mirror_fumen": "v115@VghlHewhglHewhglR4BeQ4BeAtwhR4CeR4BtwhRpAe?i0Q4AtwhglRpBewwg0RpwhglBtAexwg0RpwhhlBtAewwi0w?hJeAgH"
+    },
+    {
+     "label": "E",
+     "bag2_orders_reaching_tst_of_5040": 1008,
+     "rows": [
+      "..........",
+      "......IIII",
+      "S..Z..ZZLL",
+      "SSZZ...ZZL",
+      "ISZLLL.OOL",
+      "IJJLT..OOJ",
+      "IJOOTT.SSJ",
+      "IJOOT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......IIII",
+      "S..Z....LL",
+      "SSZZ.....L",
+      ".SZLLL...L",
+      ".JJL......",
+      ".JOO......",
+      ".JOO......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgzhQ4BeAtBeBthlR4BtCeBtglwhQ4AtilAeRpglwh?h0glwwBeRpg0whg0RpxwAeR4g0whg0RpwwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      "IIII......",
+      "JJSS..S..Z",
+      "JSS...SSZZ",
+      "JOO.JJJSZI",
+      "LOO..TJLLI",
+      "LZZ.TTOOLI",
+      "LLZZ.TOOLI"
+     ],
+     "mirror_fumen": "v115@fgzhFeh0R4BeQ4BeAtg0R4CeR4Btg0RpAei0Q4Atwh?glRpBewwg0hlwhglBtAexwRpglwhhlBtAewwRpglwhJeAgH"
+    },
+    {
+     "label": "F",
+     "bag2_orders_reaching_tst_of_5040": 2520,
+     "rows": [
+      "..........",
+      "......JJJI",
+      "S..Z..ZZJI",
+      "SSZZ...ZZI",
+      "ISZLLL.OOI",
+      "IOOLT..OOJ",
+      "IOOLTT.SSJ",
+      "ILLLT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......JJJI",
+      "S..Z....JI",
+      "SSZZ.....I",
+      ".SZLLL...I",
+      ".OOL......",
+      ".OOL......",
+      ".LLL......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgi0whQ4BeAtBeBtg0whR4BtCeBtxhQ4AtilAeRpxh?RpglwwBeRpg0whRpglxwAeR4g0whilwwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      "ILLL......",
+      "ILSS..S..Z",
+      "ISS...SSZZ",
+      "IOO.JJJSZI",
+      "LOO..TJOOI",
+      "LZZ.TTJOOI",
+      "LLZZ.TJJJI"
+     ],
+     "mirror_fumen": "v115@fgwhilFewhglR4BeQ4BeAtwhR4CeR4BtwhRpAei0Q4?AtwhglRpBewwg0RpwhglBtAexwg0RpwhhlBtAewwi0whJeA?gH"
+    },
+    {
+     "label": "G",
+     "bag2_orders_reaching_tst_of_5040": 336,
+     "rows": [
+      "..L.......",
+      "..L......I",
+      "OOLL..ZZ.I",
+      "OOSS...ZZI",
+      "ISSLLL.OOI",
+      "IZZLT..OOJ",
+      "IJZZTT.SSJ",
+      "IJJJT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..L.......",
+      "..L......I",
+      "OOLL.....I",
+      "OOSS.....I",
+      ".SSLLL...I",
+      ".ZZL......",
+      ".JZZ......",
+      ".JJJ......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@XgglIeglFewhRphlBeBtAewhRpR4CeBtxhR4ilAeRp?xhBtglwwBeRpg0whg0BtxwAeR4g0whi0wwAeR4h0JeAgH",
+     "mirror_rows": [
+      ".......J..",
+      "I......J..",
+      "I.SS..JJOO",
+      "ISS...ZZOO",
+      "IOO.JJJZZI",
+      "LOO..TJSSI",
+      "LZZ.TTSSLI",
+      "LLZZ.TLLLI"
+     ],
+     "mirror_fumen": "v115@cgg0BewhFeg0BewhAeR4Beh0RpwhR4CeBtRpwhRpAe?i0BtwhglRpBewwg0R4whglBtAexwR4glwhhlBtAewwilwhJ?eAgH"
+    },
+    {
+     "label": "H",
+     "bag2_orders_reaching_tst_of_5040": 1288,
+     "rows": [
+      "..L.......",
+      "..L......I",
+      "OOLL..ZZ.I",
+      "OOZJ...ZZI",
+      "IZZJJJ.OOI",
+      "IZSST..OOJ",
+      "ISSLTT.SSJ",
+      "ILLLT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..L.......",
+      "..L......I",
+      "OOLL.....I",
+      "OOZJ.....I",
+      ".ZZJJJ...I",
+      ".ZSS......",
+      ".SSL......",
+      ".LLL......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@XgglIeglFewhRphlBeBtAewhRpAtg0CeBtxhBti0Ae?RpxhAtR4wwBeRpg0whR4glxwAeR4g0whilwwAeR4h0JeAgH",
+     "mirror_rows": [
+      ".......J..",
+      "I......J..",
+      "I.SS..JJOO",
+      "ISS...LSOO",
+      "IOO.LLLSSI",
+      "LOO..TZZSI",
+      "LZZ.TTJZZI",
+      "LLZZ.TJJJI"
+     ],
+     "mirror_fumen": "v115@cgg0BewhFeg0BewhAeR4Beh0RpwhR4CeglQ4RpwhRp?AeilR4whglRpBewwBtQ4whglBtAexwg0BtwhhlBtAewwi0w?hJeAgH"
+    },
+    {
+     "label": "I",
+     "bag2_orders_reaching_tst_of_5040": 1064,
+     "rows": [
+      "..J.......",
+      "..J......I",
+      "SJJZ..ZZ.I",
+      "SSZZ...ZZI",
+      "ISZLLL.OOI",
+      "IOOLT..OOJ",
+      "IOOLTT.SSJ",
+      "ILLLT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..J.......",
+      "..J......I",
+      "SJJZ.....I",
+      "SSZZ.....I",
+      ".SZLLL...I",
+      ".OOL......",
+      ".OOL......",
+      ".LLL......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@Xgg0Ieg0FewhQ4h0AtBeBtAewhR4BtCeBtxhQ4Atil?AeRpxhRpglwwBeRpg0whRpglxwAeR4g0whilwwAeR4h0JeA?gH",
+     "mirror_rows": [
+      ".......L..",
+      "I......L..",
+      "I.SS..SLLZ",
+      "ISS...SSZZ",
+      "IOO.JJJSZI",
+      "LOO..TJOOI",
+      "LZZ.TTJOOI",
+      "LLZZ.TJJJI"
+     ],
+     "mirror_fumen": "v115@cgglBewhFeglBewhAeR4BeQ4hlAtwhR4CeR4BtwhRp?Aei0Q4AtwhglRpBewwg0RpwhglBtAexwg0RpwhhlBtAewwi?0whJeAgH"
+    },
+    {
+     "label": "J",
+     "bag2_orders_reaching_tst_of_5040": 236,
+     "rows": [
+      "..........",
+      ".SS.......",
+      "SSOO..ZZLL",
+      "LLOO...ZZL",
+      "ILIIII.OOL",
+      "ILZJT..OOJ",
+      "IZZJTT.SSJ",
+      "IZJJT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".SS.......",
+      "SSOO....LL",
+      "LLOO.....L",
+      ".LIIII...L",
+      ".LZJ......",
+      ".ZZJ......",
+      ".ZJJ......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggR4GeR4RpBeBtjlRpCeBtglwhglzhAeRpglwhglAt?g0wwBeRpg0whBtg0xwAeR4g0whAth0wwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......ZZ.",
+      "JJSS..OOZZ",
+      "JSS...OOJJ",
+      "JOO.IIIIJI",
+      "LOO..TLSJI",
+      "LZZ.TTLSSI",
+      "LLZZ.TLLSI"
+     ],
+     "mirror_fumen": "v115@mgBtAeh0R4BeRpBtg0R4CeRpi0RpAezhg0whglRpBe?wwglQ4g0whglBtAexwglR4whhlBtAewwhlQ4whJeAgH"
+    },
+    {
+     "label": "K",
+     "bag2_orders_reaching_tst_of_5040": 736,
+     "rows": [
+      "..........",
+      ".ZS.......",
+      "ZZSS..ZZLL",
+      "ZJJS...ZZL",
+      "IJIIII.OOL",
+      "IJLLT..OOJ",
+      "IOOLTT.SSJ",
+      "IOOLT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".ZS.......",
+      "ZZSS....LL",
+      "ZJJS.....L",
+      ".JIIII...L",
+      ".JLL......",
+      ".OOL......",
+      ".OOL......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggAtQ4GeBtR4BeBthlAth0Q4CeBtglwhg0zhAeRpgl?whg0hlwwBeRpg0whRpglxwAeR4g0whRpglwwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......ZS.",
+      "JJSS..ZZSS",
+      "JSS...ZLLS",
+      "JOO.IIIILI",
+      "LOO..TJJLI",
+      "LZZ.TTJOOI",
+      "LLZZ.TJOOI"
+     ],
+     "mirror_fumen": "v115@mgAtQ4Aeh0R4BeBtR4g0R4CeAthlQ4g0RpAezhglwh?glRpBewwh0glwhglBtAexwg0RpwhhlBtAewwg0RpwhJeAgH"
+    },
+    {
+     "label": "L",
+     "bag2_orders_reaching_tst_of_5040": 672,
+     "rows": [
+      "I.........",
+      "I.S.......",
+      "I.SS..ZZLL",
+      "IOOS...ZZL",
+      "IOOLLL.OOL",
+      "IZZLT..OOJ",
+      "IJZZTT.SSJ",
+      "IJJJT.SSJJ"
+     ],
+     "bag2_rows": [
+      "I.........",
+      "I.S.......",
+      "I.SS....LL",
+      "IOOS.....L",
+      ".OOLLL...L",
+      ".ZZL......",
+      ".JZZ......",
+      ".JJJ......"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@VgwhIewhAeQ4GewhAeR4BeBthlwhRpQ4CeBtglwhRp?ilAeRpglwhBtglwwBeRpg0whg0BtxwAeR4g0whi0wwAeR4h?0JeAgH",
+     "mirror_rows": [
+      ".........I",
+      ".......Z.I",
+      "JJSS..ZZ.I",
+      "JSS...ZOOI",
+      "JOO.JJJOOI",
+      "LOO..TJSSI",
+      "LZZ.TTSSLI",
+      "LLZZ.TLLLI"
+     ],
+     "mirror_fumen": "v115@egwhGeAtAewhh0R4BeBtAewhg0R4CeAtRpwhg0RpAe?i0RpwhglRpBewwg0R4whglBtAexwR4glwhhlBtAewwilwhJ?eAgH"
+    }
+   ]
+  },
+  {
+   "name": "ツクヨミ砲 3 号",
+   "id": "h_29_337",
+   "bag1_pieces": 6,
+   "hold": "J",
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "......Z...",
+     ".....ZZSS.",
+     "...T.ZSSL.",
+     "..TTOOLLL.",
+     "...TOOIIII"
+    ],
+    "fumen": "v115@5gAtHeBtR4DewwAeAtR4glCexwRpilDewwRpzhJeAg?H"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "...S......",
+     ".ZZSS.....",
+     ".JZZS.T...",
+     ".JJJOOTT..",
+     "IIIIOOT..."
+    ],
+    "fumen": "v115@2gQ4GeBtR4Feg0BtQ4AewwDei0RpxwBezhRpwwMeAg?H"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "I",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "L",
+     "cells": [
+      [
+       6,
+       1
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       8,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       6,
+       2
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       8,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       6,
+       4
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "A",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      ".......S..",
+      ".......SS.",
+      "JJ..OOZZS.",
+      "J...OOZZZI",
+      "J.JJJZZSSI",
+      "L..TJZSSLI",
+      "L.TTOOLLLI",
+      "LL.TOOIIII"
+     ],
+     "bag2_rows": [
+      ".......S..",
+      ".......SS.",
+      "JJ..OOZZS.",
+      "J...OO.ZZI",
+      "J.JJJ....I",
+      "L...J....I",
+      "L........I",
+      "LL........"
+     ],
+     "tst": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "fumen": "v115@cgQ4IeR4Aeh0BeRpBtQ4Aeg0CeRpCtwhg0Aei0BtR4?whglBewwg0AtR4glwhglAexwRpilwhhlAewwRpzhJeAgH",
+     "mirror_rows": [
+      "..Z.......",
+      ".ZZ.......",
+      ".ZSSOO..LL",
+      "ISSSOO...L",
+      "IZZSSLLL.L",
+      "IJZZSLT..J",
+      "IJJJOOTT.J",
+      "IIIIOOT.JJ"
+     ],
+     "mirror_fumen": "v115@XgAtHeBtHeAtR4RpBehlwhS4RpCeglwhBtR4ilAegl?whg0BtQ4glwwBeg0whi0RpxwAeg0zhRpwwAeh0JeAgH"
+    },
+    {
+     "label": "B",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "..........",
+      ".....ZZ...",
+      "JJ..OOZZSS",
+      "J...OOZSSI",
+      "J.JJJZZSSI",
+      "L..TJZSSLI",
+      "L.TTOOLLLI",
+      "LL.TOOIIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".....ZZ...",
+      "JJ..OOZZSS",
+      "J...OO.SSI",
+      "J.JJJ....I",
+      "L...J....I",
+      "L........I",
+      "LL........"
+     ],
+     "tst": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "fumen": "v115@kgBtCeh0BeRpBtR4g0CeRpAtR4whg0Aei0BtR4whgl?Bewwg0AtR4glwhglAexwRpilwhhlAewwRpzhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "...SS.....",
+      "ZZSSOO..LL",
+      "IZZSOO...L",
+      "IZZSSLLL.L",
+      "IJZZSLT..J",
+      "IJJJOOTT.J",
+      "IIIIOOT.JJ"
+     ],
+     "mirror_fumen": "v115@igR4EeBtR4RpBehlwhBtQ4RpCeglwhBtR4ilAeglwh?g0BtQ4glwwBeg0whi0RpxwAeg0zhRpwwAeh0JeAgH"
+    },
+    {
+     "label": "C",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "..........",
+      "......S..Z",
+      "JJ..OOSSZZ",
+      "J...OOZSZI",
+      "J.JJJZZSSI",
+      "L..TJZSSLI",
+      "L.TTOOLLLI",
+      "LL.TOOIIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......S..Z",
+      "JJ..OOSSZZ",
+      "J...OO.SZI",
+      "J.JJJ....I",
+      "L...J....I",
+      "L........I",
+      "LL........"
+     ],
+     "tst": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "fumen": "v115@lgQ4BeAth0BeRpR4Btg0CeRpAtQ4Atwhg0Aei0BtR4?whglBewwg0AtR4glwhglAexwRpilwhhlAewwRpzhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "S..Z......",
+      "SSZZOO..LL",
+      "ISZSOO...L",
+      "IZZSSLLL.L",
+      "IJZZSLT..J",
+      "IJJJOOTT.J",
+      "IIIIOOT.JJ"
+     ],
+     "mirror_fumen": "v115@fgQ4BeAtFeR4BtRpBehlwhQ4AtQ4RpCeglwhBtR4il?Aeglwhg0BtQ4glwwBeg0whi0RpxwAeg0zhRpwwAeh0JeAgH"
+    }
+   ]
+  },
+  {
+   "name": "ツクヨミ砲 4 号",
+   "id": "g_0_11278",
+   "bag1_pieces": 6,
+   "hold": "L",
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     ".ZOOS.T..J",
+     "ZZOOSSTT.J",
+     "ZIIIIST.JJ"
+    ],
+    "fumen": "v115@IhAtRpQ4AewwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0Je?AgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     "L..T.ZOOS.",
+     "L.TTZZOOSS",
+     "LL.TZIIIIS"
+    ],
+    "fumen": "v115@HhglBewwAeAtRpQ4AeglAexwBtRpR4hlAewwAtzhQ4?JeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "Z",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       6,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       9,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "A",
+     "bag2_orders_reaching_tst_of_5040": 2258,
+     "rows": [
+      "........JJ",
+      "........JI",
+      ".SS.OO..JI",
+      "SSZZOO...I",
+      "LLLZZLLL.I",
+      "LZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "........JI",
+      ".SS.OO..JI",
+      "SSZZOO...I",
+      "LLLZZLLL.I",
+      "L....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0Heg0whAeR4AeRpBeg0whR4BtRpCewhilBtilAe?whglAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH",
+     "mirror_rows": [
+      "LL........",
+      "IL........",
+      "IL..OO.ZZ.",
+      "I...OOSSZZ",
+      "I.JJJSSJJJ",
+      "L..TJZOOSJ",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@VghlHewhglHewhglBeRpAeBtAewhCeRpR4BtwhAei0?R4i0glBewwg0AtRpQ4g0glAexwBtRpR4hlAewwAtzhQ4JeA?gH"
+    },
+    {
+     "label": "B",
+     "bag2_orders_reaching_tst_of_5040": 3528,
+     "rows": [
+      "........OO",
+      "........OO",
+      "I..SSZ..LL",
+      "IJSSZZ...L",
+      "IJJJZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "........OO",
+      "........OO",
+      "I..SSZ..LL",
+      "IJSSZZ...L",
+      "IJJJZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@dgRpHeRpwhBeR4AtBehlwhg0R4BtCeglwhi0AtilAe?glwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH",
+     "mirror_rows": [
+      "OO........",
+      "OO........",
+      "JJ..SZZ..I",
+      "J...SSZZLI",
+      "J.JJJSLLLI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@VgRpHeRpHeh0BeQ4BtBewhg0CeR4Btglwhg0Aei0Q4?ilwhglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeA?gH"
+    },
+    {
+     "label": "C",
+     "bag2_orders_reaching_tst_of_5040": 1904,
+     "rows": [
+      "...OO.....",
+      "...OO.....",
+      "I..SSZ..LL",
+      "IJSSZZ...L",
+      "IJJJZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "...OO.....",
+      "...OO.....",
+      "I..SSZ..LL",
+      "IJSSZZ...L",
+      "IJJJZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@YgRpHeRpEewhBeR4AtBehlwhg0R4BtCeglwhi0Atil?AeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeA?gH",
+     "mirror_rows": [
+      ".....OO...",
+      ".....OO...",
+      "JJ..SZZ..I",
+      "J...SSZZLI",
+      "J.JJJSLLLI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@agRpHeRpCeh0BeQ4BtBewhg0CeR4Btglwhg0Aei0Q4?ilwhglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeA?gH"
+    },
+    {
+     "label": "D",
+     "bag2_orders_reaching_tst_of_5040": 3360,
+     "rows": [
+      "........JJ",
+      "........JI",
+      "OOS..Z..JI",
+      "OOSSZZ...I",
+      "LLLSZLLL.I",
+      "LZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "........JI",
+      "OOS..Z..JI",
+      "OOSSZZ...I",
+      "LLLSZLLL.I",
+      "L....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0Heg0whRpQ4BeAtBeg0whRpR4BtCewhilQ4Atil?AewhglAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeA?gH",
+     "mirror_rows": [
+      "LL........",
+      "IL........",
+      "IL..S..ZOO",
+      "I...SSZZOO",
+      "I.JJJSZJJJ",
+      "L..TJZOOSJ",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@VghlHewhglHewhglBeQ4BeAtRpwhCeR4BtRpwhAei0?Q4Ati0glBewwg0AtRpQ4g0glAexwBtRpR4hlAewwAtzhQ4J?eAgH"
+    },
+    {
+     "label": "E",
+     "bag2_orders_reaching_tst_of_5040": 1232,
+     "rows": [
+      "..........",
+      "...ZZ.....",
+      "IJJJZZ..LL",
+      "IOOJSS...L",
+      "IOOSSLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "...ZZ.....",
+      "IJJJZZ..LL",
+      "IOOJSS...L",
+      "IOOSSLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@igBtEewhi0BtBehlwhRpg0R4CeglwhRpR4ilAeglwh?AtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH",
+     "mirror_rows": [
+      "..........",
+      ".....SS...",
+      "JJ..SSLLLI",
+      "J...ZZLOOI",
+      "J.JJJZZOOI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@kgR4Ceh0BeR4ilwhg0CeBtglRpwhg0Aei0BtRpwhgl?Bewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeAgH"
+    },
+    {
+     "label": "F",
+     "bag2_orders_reaching_tst_of_5040": 2436,
+     "rows": [
+      "..........",
+      "..SS......",
+      "ISSJJZ..LL",
+      "IOOJZZ...L",
+      "IOOJZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "..SS......",
+      "ISSJJZ..LL",
+      "IOOJZZ...L",
+      "IOOJZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@hgR4FewhR4h0AtBehlwhRpg0BtCeglwhRpg0AtilAe?glwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH",
+     "mirror_rows": [
+      "..........",
+      "......ZZ..",
+      "JJ..SLLZZI",
+      "J...SSLOOI",
+      "J.JJJSLOOI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@lgBtBeh0BeQ4hlBtwhg0CeR4glRpwhg0Aei0Q4glRp?whglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeAgH"
+    },
+    {
+     "label": "G",
+     "bag2_orders_reaching_tst_of_5040": 2296,
+     "rows": [
+      "..S.......",
+      "..SS......",
+      "IJJS.Z..LL",
+      "IJOOZZ...L",
+      "IJOOZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "..S.......",
+      "..SS......",
+      "IJJS.Z..LL",
+      "IJOOZZ...L",
+      "IJOOZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@XgQ4IeR4Fewhh0Q4AeAtBehlwhg0RpBtCeglwhg0Rp?AtilAeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh?0JeAgH",
+     "mirror_rows": [
+      ".......Z..",
+      "......ZZ..",
+      "JJ..S.ZLLI",
+      "J...SSOOLI",
+      "J.JJJSOOLI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@cgAtHeBtBeh0BeQ4AeAthlwhg0CeR4Rpglwhg0Aei0?Q4RpglwhglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ?4JeAgH"
+    },
+    {
+     "label": "H",
+     "bag2_orders_reaching_tst_of_5040": 1624,
+     "rows": [
+      "..........",
+      ".OO.......",
+      "IOOSSZ..LL",
+      "IJSSZZ...L",
+      "IJJJZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".OO.......",
+      "IOOSSZ..LL",
+      "IJSSZZ...L",
+      "IJJJZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@ggRpGewhRpR4AtBehlwhg0R4BtCeglwhi0AtilAegl?whAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......OO.",
+      "JJ..SZZOOI",
+      "J...SSZZLI",
+      "J.JJJSLLLI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@mgRpAeh0BeQ4BtRpwhg0CeR4Btglwhg0Aei0Q4ilwh?glBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeAgH"
+    },
+    {
+     "label": "I",
+     "bag2_orders_reaching_tst_of_5040": 2320,
+     "rows": [
+      "I.........",
+      "I...S.....",
+      "I.JJSS..LL",
+      "IZJOOS...L",
+      "ZZJOOLLL.L",
+      "ZZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "I.........",
+      "I...S.....",
+      "I.JJSS..LL",
+      "IZJOOS...L",
+      "ZZJOOLLL.L",
+      "Z....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@VgwhIewhCeQ4EewhAeh0R4BehlwhAtg0RpQ4CeglBt?g0RpilAeglBtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh?0JeAgH",
+     "mirror_rows": [
+      ".........I",
+      ".....Z...I",
+      "JJ..ZZLL.I",
+      "J...ZOOLSI",
+      "J.JJJOOLSS",
+      "L..TJZOOSS",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@egwhEeAtCewhh0BeBthlAewhg0CeAtRpglQ4whg0Ae?i0RpglR4glBewwg0AtRpR4glAexwBtRpR4hlAewwAtzhQ4J?eAgH"
+    },
+    {
+     "label": "J",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "I.........",
+      "I.S.......",
+      "I.SSOO..LL",
+      "IZJSOO...L",
+      "ZZJJJLLL.L",
+      "ZZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "I.........",
+      "I.S.......",
+      "I.SSOO..LL",
+      "IZJSOO...L",
+      "ZZJJJLLL.L",
+      "Z....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@VgwhIewhAeQ4GewhAeR4RpBehlwhAtg0Q4RpCeglBt?i0ilAeglBtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0J?eAgH",
+     "mirror_rows": [
+      ".........I",
+      ".......Z.I",
+      "JJ..OOZZ.I",
+      "J...OOZLSI",
+      "J.JJJLLLSS",
+      "L..TJZOOSS",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@egwhGeAtAewhh0BeRpBtAewhg0CeRpAtglQ4whg0Ae?i0ilR4glBewwg0AtRpR4glAexwBtRpR4hlAewwAtzhQ4JeA?gH"
+    },
+    {
+     "label": "K",
+     "bag2_orders_reaching_tst_of_5040": 2048,
+     "rows": [
+      "S.........",
+      "SS........",
+      "IS.JJZ..LL",
+      "IOOJZZ...L",
+      "IOOJZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "S.........",
+      "SS........",
+      "IS.JJZ..LL",
+      "IOOJZZ...L",
+      "IOOJZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@VgQ4IeR4HewhQ4Aeh0AtBehlwhRpg0BtCeglwhRpg0?AtilAeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh?0JeAgH",
+     "mirror_rows": [
+      ".........Z",
+      "........ZZ",
+      "JJ..SLL.ZI",
+      "J...SSLOOI",
+      "J.JJJSLOOI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@egAtHeBth0BeQ4hlAeAtwhg0CeR4glRpwhg0Aei0Q4?glRpwhglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4J?eAgH"
+    },
+    {
+     "label": "L",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "S.........",
+      "SS........",
+      "ISOO.Z..LL",
+      "IJOOZZ...L",
+      "IJJJZLLL.L",
+      "IZOOSLT..J",
+      "ZZOOSSTT.J",
+      "ZIIIIST.JJ"
+     ],
+     "bag2_rows": [
+      "S.........",
+      "SS........",
+      "ISOO.Z..LL",
+      "IJOOZZ...L",
+      "IJJJZLLL.L",
+      "I....L....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       8,
+       1
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ]
+     ],
+     "fumen": "v115@VgQ4IeR4HewhQ4RpAeAtBehlwhg0RpBtCeglwhi0At?ilAeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0J?eAgH",
+     "mirror_rows": [
+      ".........Z",
+      "........ZZ",
+      "JJ..S.OOZI",
+      "J...SSOOLI",
+      "J.JJJSLLLI",
+      "L..TJZOOSI",
+      "L.TTZZOOSS",
+      "LL.TZIIIIS"
+     ],
+     "mirror_fumen": "v115@egAtHeBth0BeQ4AeRpAtwhg0CeR4Rpglwhg0Aei0Q4?ilwhglBewwg0AtRpQ4whglAexwBtRpR4hlAewwAtzhQ4JeA?gH"
+    }
+   ]
+  },
+  {
+   "name": "ツクヨミ砲 5 号",
+   "id": "g_0_13863",
+   "bag1_pieces": 7,
+   "hold": null,
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "........Z.",
+     "I..JJJ.ZZ.",
+     "I...TJ.ZSS",
+     "I..TTOOSSL",
+     "I...TOOLLL"
+    ],
+    "fumen": "v115@7gAtAewhBei0AeBtAewhCewwg0AeAtR4whBexwRpR4?glwhCewwRpilJeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     ".S........",
+     ".SS.LLL..I",
+     "ZZS.LT...I",
+     "JZZOOTT..I",
+     "JJJOOT...I"
+    ],
+    "fumen": "v115@0gQ4IeR4AeilBewhBtQ4AeglwwCewhg0BtRpxwBewh?i0RpwwCewhJeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "L",
+     "cells": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       9,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       5,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       7,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       8,
+       4
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       5,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       5,
+       3
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "-",
+     "bag2_orders_reaching_tst_of_5040": 1064,
+     "rows": [
+      "..........",
+      ".OO...Z..I",
+      "SOO..ZZ..I",
+      "SS...ZJJZI",
+      "IS.JJJJZZI",
+      "IL..TJJZSS",
+      "IL.TTOOSSL",
+      "ILL.TOOLLL"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".OO...Z..I",
+      "SOO..ZZ..I",
+      "SS...ZJJ.I",
+      ".S....J..I",
+      ".L....J...",
+      ".L........",
+      ".LL......."
+     ],
+     "tst": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "fumen": "v115@ggRpCeAtBewhQ4RpBeBtBewhR4CeAth0AtxhQ4Aej0?BtxhglBewwh0AtR4whglAexwRpR4glwhhlAewwRpilJeAgH",
+     "mirror_rows": [
+      "..........",
+      "I..S...OO.",
+      "I..SS..OOZ",
+      "ISLLS...ZZ",
+      "ISSLLLL.ZI",
+      "ZZSLLT..JI",
+      "JZZOOTT.JI",
+      "JJJOOT.JJI"
+     ],
+     "mirror_fumen": "v115@fgwhBeQ4CeRpAewhBeR4BeRpAtwhQ4hlQ4CeBtwhR4?jlAeAtwhBtQ4hlwwBeg0whg0BtRpxwAeg0whi0RpwwAeh0w?hJeAgH"
+    }
+   ]
+  },
+  {
+   "name": "追加の候補(名前未定)",
+   "id": "g_0_9466",
+   "bag1_pieces": 6,
+   "hold": "L",
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     ".......I..",
+     ".......I.Z",
+     ".......IZZ",
+     "....T..IZJ",
+     "..OOTT.SSJ",
+     "..OOT.SSJJ"
+    ],
+    "fumen": "v115@wgwhIewhAeAtGewhBtDewwBewhAtg0BeRpxwAeR4g0?BeRpwwAeR4h0JeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..I.......",
+     "S.I.......",
+     "SSI.......",
+     "LSI..T....",
+     "LZZ.TTOO..",
+     "LLZZ.TOO.."
+    ],
+    "fumen": "v115@rgwhGeQ4AewhGeR4whGeglQ4whBewwDeglBtAexwRp?BehlBtAewwRpLeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "O",
+     "cells": [
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       9,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       7,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       7,
+       5
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       3
+      ],
+      [
+       9,
+       4
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "-",
+     "bag2_orders_reaching_tst_of_5040": 848,
+     "rows": [
+      "..........",
+      "......LLLZ",
+      "..OO..LIZZ",
+      "ISOO...IZZ",
+      "ISSLLL.IZZ",
+      "IJSLT..IZJ",
+      "IJOOTT.SSJ",
+      "JJOOT.SSJJ"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......LLLZ",
+      "..OO..L.ZZ",
+      "ISOO....Z.",
+      "ISSLLL....",
+      "IJSL......",
+      "IJ........",
+      "JJ........"
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgilAtBeRpBeglwhBtwhQ4RpCewhBtwhR4ilAewhBt?whg0Q4glwwBewhAtg0whg0RpxwAeR4i0RpwwAeR4h0JeAgH",
+     "mirror_rows": [
+      "..........",
+      "SJJJ......",
+      "SSIJ..OO..",
+      "SSI...OOZI",
+      "SSI.JJJZZI",
+      "LSI..TJZLI",
+      "LZZ.TTOOLI",
+      "LLZZ.TOOLL"
+     ],
+     "mirror_fumen": "v115@fgQ4i0FeR4whg0BeRpBeR4whCeRpAtwhR4whAei0Bt?whglQ4whBewwg0AtglwhglBtAexwRpglwhhlBtAewwRphlJ?eAgH"
+    }
+   ]
+  },
+  {
+   "name": "迷走砲(Z ホールドの形)",
+   "id": "g_0_10781",
+   "bag1_pieces": 6,
+   "hold": "Z",
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     "I.........",
+     "ILS.T..J..",
+     "ILSSTT.JOO",
+     "ILLST.JJOO"
+    ],
+    "fumen": "v115@9gwhIewhglQ4AewwBeg0BewhglR4xwAeg0RpwhhlQ4?wwAeh0RpJeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     ".........I",
+     "..L..T.ZJI",
+     "OOL.TTZZJI",
+     "OOLL.TZJJI"
+    ],
+    "fumen": "v115@GhwhBeglBewwAeAtg0whRpglAexwBtg0whRphlAeww?Ath0whJeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "I",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "L",
+     "cells": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       7,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "A",
+     "bag2_orders_reaching_tst_of_5040": 3360,
+     "rows": [
+      "..........",
+      "......OOJI",
+      "S..Z..OOJI",
+      "SSZZ...JJI",
+      "ISZLLL.ZZI",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......OOJI",
+      "S..Z..OOJI",
+      "SSZZ...JJI",
+      ".SZLLL.ZZI",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgRpg0whQ4BeAtBeRpg0whR4BtCeh0xhQ4AtilAeBt?xhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH",
+     "mirror_rows": [
+      "..........",
+      "ILOO......",
+      "ILOO..S..Z",
+      "ILL...SSZZ",
+      "ISS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@fgwhglRpFewhglRpBeQ4BeAtwhhlCeR4BtwhR4Aei0?Q4AtwhR4glBewwg0Atg0whRpglAexwBtg0whRphlAewwAth?0whJeAgH"
+    },
+    {
+     "label": "B",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "........JJ",
+      "..S.....JI",
+      "..SS..ZZJI",
+      ".OOS...ZZI",
+      "IOOLLL.ZZI",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "..S.....JI",
+      "..SS..ZZJI",
+      ".OOS...ZZI",
+      ".OOLLL.ZZI",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0BeQ4Eeg0whBeR4BeBtg0whAeRpQ4CeBtxhRpil?AeBtxhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0R?pJeAgH",
+     "mirror_rows": [
+      "LL........",
+      "IL.....Z..",
+      "ILSS..ZZ..",
+      "ISS...ZOO.",
+      "ISS.JJJOOI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@VghlHewhglEeAtBewhglR4BeBtBewhR4CeAtRpAewh?R4Aei0RpwhR4glBewwg0Atg0whRpglAexwBtg0whRphlAew?wAth0whJeAgH"
+    },
+    {
+     "label": "C",
+     "bag2_orders_reaching_tst_of_5040": 1512,
+     "rows": [
+      "..........",
+      ".ZZ.......",
+      "OOZZ..IIII",
+      "OOSS...JJJ",
+      "ISSLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".ZZ.......",
+      "OOZZ..IIII",
+      "OOSS...JJJ",
+      ".SSLLL.ZZJ",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggBtGeRpBtBezhRpR4Cei0whR4ilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......SS.",
+      "IIII..SSOO",
+      "LLL...ZZOO",
+      "LSS.JJJZZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgR4AezhBeR4RpilCeBtRpglR4Aei0BtwhR4glBeww?g0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "D",
+     "bag2_orders_reaching_tst_of_5040": 1776,
+     "rows": [
+      "..........",
+      ".OO.......",
+      "SOOZ..IIII",
+      "SSZZ...JJJ",
+      "ISZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".OO.......",
+      "SOOZ..IIII",
+      "SSZZ...JJJ",
+      ".SZLLL.ZZJ",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggRpGeQ4RpAtBezhR4BtCei0whQ4AtilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......OO.",
+      "IIII..SOOZ",
+      "LLL...SSZZ",
+      "LSS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgRpAezhBeQ4RpAtilCeR4BtglR4Aei0Q4AtwhR4gl?Bewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "E",
+     "bag2_orders_reaching_tst_of_5040": 2160,
+     "rows": [
+      "..........",
+      ".SS.......",
+      "SSOO..IIII",
+      "ZZOO...JJJ",
+      "IZZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".SS.......",
+      "SSOO..IIII",
+      "ZZOO...JJJ",
+      ".ZZLLL.ZZJ",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggR4GeR4RpBezhBtRpCei0whBtilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......ZZ.",
+      "IIII..OOZZ",
+      "LLL...OOSS",
+      "LSS.JJJSSI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgBtAezhBeRpBtilCeRpR4glR4Aei0R4whR4glBeww?g0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "F",
+     "bag2_orders_reaching_tst_of_5040": 1856,
+     "rows": [
+      "..........",
+      ".ZS.......",
+      "ZZSS..IIII",
+      "ZOOS...JJJ",
+      "IOOLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".ZS.......",
+      "ZZSS..IIII",
+      "ZOOS...JJJ",
+      ".OOLLL.ZZJ",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggAtQ4GeBtR4BezhAtRpQ4Cei0whRpilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......ZS.",
+      "IIII..ZZSS",
+      "LLL...ZOOS",
+      "LSS.JJJOOI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgAtQ4AezhBeBtR4ilCeAtRpQ4glR4Aei0RpwhR4gl?Bewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "G",
+     "bag2_orders_reaching_tst_of_5040": 3360,
+     "rows": [
+      "..Z.......",
+      ".ZZ.......",
+      ".ZOO..JJJI",
+      "ZZOO...SJI",
+      "IZZLLL.SSI",
+      "ILSLT..JSI",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..Z.......",
+      ".ZZ.......",
+      ".ZOO..JJJI",
+      "ZZOO...SJI",
+      ".ZZLLL.SSI",
+      "...L....SI",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@XgAtHeBtHeAtRpBei0whBtRpCeQ4g0xhBtilAeR4xh?glQ4glwwBeg0Q4xhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      ".......S..",
+      ".......SS.",
+      "ILLL..OOS.",
+      "ILZ...OOSS",
+      "IZZ.JJJSSI",
+      "IZL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@cgQ4IeR4AewhilBeRpQ4AewhglAtCeRpR4whBtAei0?R4xhAtglBewwg0Atg0whRpglAexwBtg0whRphlAewwAth0w?hJeAgH"
+    },
+    {
+     "label": "H",
+     "bag2_orders_reaching_tst_of_5040": 1548,
+     "rows": [
+      ".........I",
+      "...J...SSI",
+      "...J..SSZI",
+      "ZZJJ...ZZI",
+      "IZZLLL.ZOO",
+      "ILSLT..JOO",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      ".........I",
+      "...J...SSI",
+      "...J..SSZI",
+      "ZZJJ...ZZI",
+      ".ZZLLL.ZOO",
+      "...L....OO",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@egwhCeg0CeR4whCeg0BeR4AtwhBth0CeBtxhBtilAe?AtRpwhglQ4glwwBeg0RpwhglR4xwAeg0RpwhhlQ4wwAeh0R?pJeAgH",
+     "mirror_rows": [
+      "I.........",
+      "IZZ...L...",
+      "ISZZ..L...",
+      "ISS...LLSS",
+      "OOS.JJJSSI",
+      "OOL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@VgwhIewhBtCeglCewhQ4BtBeglCewhR4CehlR4RpQ4?Aei0R4whRpglBewwg0Atg0whRpglAexwBtg0whRphlAewwA?th0whJeAgH"
+    },
+    {
+     "label": "I",
+     "bag2_orders_reaching_tst_of_5040": 1680,
+     "rows": [
+      "........OO",
+      "........OO",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      "ISZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "........OO",
+      "........OO",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      ".SZLLL.ZZJ",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgRpHeRpQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0wh?glQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "OO........",
+      "OO........",
+      "IIII..S..Z",
+      "LLL...SSZZ",
+      "LSS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@VgRpHeRpHezhBeQ4BeAtilCeR4BtglR4Aei0Q4Atwh?R4glBewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeA?gH"
+    },
+    {
+     "label": "J",
+     "bag2_orders_reaching_tst_of_5040": 1680,
+     "rows": [
+      "......OO..",
+      "......OO..",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      "ISZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "......OO..",
+      "......OO..",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      ".SZLLL.ZZJ",
+      "...L....ZZ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@bgRpHeRpBeQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0?whglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH",
+     "mirror_rows": [
+      "..OO......",
+      "..OO......",
+      "IIII..S..Z",
+      "LLL...SSZZ",
+      "LSS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@XgRpHeRpFezhBeQ4BeAtilCeR4BtglR4Aei0Q4Atwh?R4glBewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeA?gH"
+    },
+    {
+     "label": "K",
+     "bag2_orders_reaching_tst_of_5040": 1184,
+     "rows": [
+      "..........",
+      "ZZ........",
+      "SZZZ..IIII",
+      "SSZZ...OOJ",
+      "ISZLLL.OOJ",
+      "ILSLT..JJJ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      "ZZ........",
+      "SZZZ..IIII",
+      "SSZZ...OOJ",
+      ".SZLLL.OOJ",
+      "...L....JJ",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@fgBtHeQ4CtBezhR4BtCeRpg0whQ4AtilAeRpg0whgl?Q4glwwBei0whglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      "........SS",
+      "IIII..SSSZ",
+      "LOO...SSZZ",
+      "LOO.JJJSZI",
+      "LLL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@ngR4zhBeS4AtglRpCeR4BtglRpAei0Q4AtwhilBeww?g0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    }
+   ]
+  },
+  {
+   "name": "迷走砲(公表の 7 個の形)",
+   "id": "g_0_10255",
+   "bag1_pieces": 7,
+   "hold": null,
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     "I......ZZ.",
+     "ILS.T..JZZ",
+     "ILSSTT.JOO",
+     "ILLST.JJOO"
+    ],
+    "fumen": "v115@9gwhFeBtAewhglQ4AewwBeg0BtwhglR4xwAeg0Rpwh?hlQ4wwAeh0RpJeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "..........",
+     ".SS......I",
+     "SSL..T.ZJI",
+     "OOL.TTZZJI",
+     "OOLL.TZJJI"
+    ],
+    "fumen": "v115@+gR4FewhR4glBewwAeAtg0whRpglAexwBtg0whRphl?AewwAth0whJeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "I",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "p": "L",
+     "cells": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       7,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "O",
+     "cells": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       8,
+       3
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "A",
+     "bag2_orders_reaching_tst_of_5040": 3360,
+     "rows": [
+      "..........",
+      "......OOJI",
+      "S..Z..OOJI",
+      "SSZZ...JJI",
+      "ISZLLL.ZZI",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......OOJI",
+      "S..Z..OOJI",
+      "SSZZ...JJI",
+      ".SZLLL...I",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgRpg0whQ4BeAtBeRpg0whR4BtCeh0xhQ4AtilAeBt?xhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH",
+     "mirror_rows": [
+      "..........",
+      "ILOO......",
+      "ILOO..S..Z",
+      "ILL...SSZZ",
+      "ISS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@fgwhglRpFewhglRpBeQ4BeAtwhhlCeR4BtwhR4Aei0?Q4AtwhR4glBewwg0Atg0whRpglAexwBtg0whRphlAewwAth?0whJeAgH"
+    },
+    {
+     "label": "B",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "........JJ",
+      "..S.....JI",
+      "..SS..ZZJI",
+      ".OOS...ZZI",
+      "IOOLLL.ZZI",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "..S.....JI",
+      "..SS..ZZJI",
+      ".OOS...ZZI",
+      ".OOLLL...I",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0BeQ4Eeg0whBeR4BeBtg0whAeRpQ4CeBtxhRpil?AeBtxhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0R?pJeAgH",
+     "mirror_rows": [
+      "LL........",
+      "IL.....Z..",
+      "ILSS..ZZ..",
+      "ISS...ZOO.",
+      "ISS.JJJOOI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@VghlHewhglEeAtBewhglR4BeBtBewhR4CeAtRpAewh?R4Aei0RpwhR4glBewwg0Atg0whRpglAexwBtg0whRphlAew?wAth0whJeAgH"
+    },
+    {
+     "label": "C",
+     "bag2_orders_reaching_tst_of_5040": 1512,
+     "rows": [
+      "..........",
+      ".ZZ.......",
+      "OOZZ..IIII",
+      "OOSS...JJJ",
+      "ISSLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".ZZ.......",
+      "OOZZ..IIII",
+      "OOSS...JJJ",
+      ".SSLLL...J",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggBtGeRpBtBezhRpR4Cei0whR4ilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......SS.",
+      "IIII..SSOO",
+      "LLL...ZZOO",
+      "LSS.JJJZZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgR4AezhBeR4RpilCeBtRpglR4Aei0BtwhR4glBeww?g0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "D",
+     "bag2_orders_reaching_tst_of_5040": 1744,
+     "rows": [
+      "..........",
+      ".OO.......",
+      "SOOZ..IIII",
+      "SSZZ...JJJ",
+      "ISZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".OO.......",
+      "SOOZ..IIII",
+      "SSZZ...JJJ",
+      ".SZLLL...J",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggRpGeQ4RpAtBezhR4BtCei0whQ4AtilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......OO.",
+      "IIII..SOOZ",
+      "LLL...SSZZ",
+      "LSS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgRpAezhBeQ4RpAtilCeR4BtglR4Aei0Q4AtwhR4gl?Bewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "E",
+     "bag2_orders_reaching_tst_of_5040": 1840,
+     "rows": [
+      "..........",
+      ".SS.......",
+      "SSOO..IIII",
+      "ZZOO...JJJ",
+      "IZZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".SS.......",
+      "SSOO..IIII",
+      "ZZOO...JJJ",
+      ".ZZLLL...J",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggR4GeR4RpBezhBtRpCei0whBtilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......ZZ.",
+      "IIII..OOZZ",
+      "LLL...OOSS",
+      "LSS.JJJSSI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgBtAezhBeRpBtilCeRpR4glR4Aei0R4whR4glBeww?g0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "F",
+     "bag2_orders_reaching_tst_of_5040": 1856,
+     "rows": [
+      "..........",
+      ".ZS.......",
+      "ZZSS..IIII",
+      "ZOOS...JJJ",
+      "IOOLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".ZS.......",
+      "ZZSS..IIII",
+      "ZOOS...JJJ",
+      ".OOLLL...J",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggAtQ4GeBtR4BezhAtRpQ4Cei0whRpilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......ZS.",
+      "IIII..ZZSS",
+      "LLL...ZOOS",
+      "LSS.JJJOOI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@mgAtQ4AezhBeBtR4ilCeAtRpQ4glR4Aei0RpwhR4gl?Bewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeAgH"
+    },
+    {
+     "label": "G",
+     "bag2_orders_reaching_tst_of_5040": 1680,
+     "rows": [
+      "........OO",
+      "........OO",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      "ISZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "........OO",
+      "........OO",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      ".SZLLL...J",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgRpHeRpQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0wh?glQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH",
+     "mirror_rows": [
+      "OO........",
+      "OO........",
+      "IIII..S..Z",
+      "LLL...SSZZ",
+      "LSS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@VgRpHeRpHezhBeQ4BeAtilCeR4BtglR4Aei0Q4Atwh?R4glBewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeA?gH"
+    },
+    {
+     "label": "H",
+     "bag2_orders_reaching_tst_of_5040": 1680,
+     "rows": [
+      "......OO..",
+      "......OO..",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      "ISZLLL.ZZJ",
+      "ILSLT..JZZ",
+      "ILSSTT.JOO",
+      "ILLST.JJOO"
+     ],
+     "bag2_rows": [
+      "......OO..",
+      "......OO..",
+      "S..Z..IIII",
+      "SSZZ...JJJ",
+      ".SZLLL...J",
+      "...L......",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@bgRpHeRpBeQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0?whglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH",
+     "mirror_rows": [
+      "..OO......",
+      "..OO......",
+      "IIII..S..Z",
+      "LLL...SSZZ",
+      "LSS.JJJSZI",
+      "SSL..TJZJI",
+      "OOL.TTZZJI",
+      "OOLL.TZJJI"
+     ],
+     "mirror_fumen": "v115@XgRpHeRpFezhBeQ4BeAtilCeR4BtglR4Aei0Q4Atwh?R4glBewwg0Atg0whRpglAexwBtg0whRphlAewwAth0whJeA?gH"
+    }
+   ]
+  },
+  {
+   "name": "はちみつ砲",
+   "id": "g_0_3725",
+   "bag1_pieces": 7,
+   "hold": null,
+   "bag1": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     "L.........",
+     "L......ZZ.",
+     "LLT....JZZ",
+     "OOTTSS.JJJ",
+     "OOTSS.IIII"
+    ],
+    "fumen": "v115@zgglIeglFeBtAehlwwDeg0BtRpxwR4Aei0RpwwR4Ae?zhJeAgH"
+   },
+   "bag1_mirror": {
+    "rows": [
+     "..........",
+     "..........",
+     "..........",
+     ".........J",
+     ".SS......J",
+     "SSL....TJJ",
+     "LLL.ZZTTOO",
+     "IIII.ZZTOO"
+    ],
+    "fumen": "v115@8gg0AeR4Feg0R4glDewwh0ilAeBtxwRpzhAeBtwwRp?JeAgH"
+   },
+   "bag1_pieces_list": [
+    {
+     "p": "O",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "T",
+     "cells": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "S",
+     "cells": [
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       1
+      ]
+     ]
+    },
+    {
+     "p": "I",
+     "cells": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ]
+     ]
+    },
+    {
+     "p": "J",
+     "cells": [
+      [
+       7,
+       1
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       7,
+       2
+      ]
+     ]
+    },
+    {
+     "p": "L",
+     "cells": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "p": "Z",
+     "cells": [
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       8,
+       3
+      ]
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "A",
+     "bag2_orders_reaching_tst_of_5040": 1744,
+     "rows": [
+      "..........",
+      ".ZZ.......",
+      "LLZZ..IIII",
+      "LLOO...JJJ",
+      "LLOOSS.ZZJ",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      ".ZZ.......",
+      "LLZZ..IIII",
+      ".LOO...JJJ",
+      ".LOOSS...J",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@ggBtGehlBtBezhhlRpCei0hlRpR4AeBtg0hlwwR4Be?g0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "..........",
+      ".......SS.",
+      "IIII..SSJJ",
+      "LLL...OOJJ",
+      "LSS.ZZOOJJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@mgR4AezhBeR4h0ilCeRph0glR4AeBtRph0R4glBeBt?wwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "B",
+     "bag2_orders_reaching_tst_of_5040": 1184,
+     "rows": [
+      "..Z.......",
+      ".ZZ.......",
+      ".ZLL..IIII",
+      "LOOL...JJJ",
+      "LOOLSS.ZZJ",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..Z.......",
+      ".ZZ.......",
+      ".ZLL..IIII",
+      ".OOL...JJJ",
+      ".OOLSS...J",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@XgAtHeBtHeAthlBezhglRpglCei0glRpglR4AeBtg0?hlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      ".......S..",
+      ".......SS.",
+      "IIII..JJS.",
+      "LLL...JOOJ",
+      "LSS.ZZJOOJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@cgQ4IeR4AezhBeh0Q4AeilCeg0Rpg0glR4AeBtg0Rp?g0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "C",
+     "bag2_orders_reaching_tst_of_5040": 2506,
+     "rows": [
+      "..........",
+      "......LLLI",
+      "..ZJ..LOOI",
+      "LZZJ...OOI",
+      "LZJJSS.ZZI",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......LLLI",
+      "..ZJ..LOOI",
+      ".ZZJ...OOI",
+      ".ZJJSS...I",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgilwhBeAtg0BeglRpwhglBtg0CeRpwhglAth0R4Ae?BtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "IJJJ......",
+      "IOOJ..LS..",
+      "IOO...LSSJ",
+      "ISS.ZZLLSJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@fgwhi0FewhRpg0BeglQ4BewhRpCeglR4g0whR4AeBt?hlQ4g0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "D",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "..........",
+      "......IIII",
+      "..OO..ZZLL",
+      "LJOO...ZZL",
+      "LJJJSS.ZZL",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......IIII",
+      "..OO..ZZLL",
+      ".JOO...ZZL",
+      ".JJJSS...L",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgzhBeRpBeBtilg0RpCeBthli0R4AeBtilwwR4Beg0?BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "IIII......",
+      "JJSS..OO..",
+      "JSS...OOLJ",
+      "JSS.ZZLLLJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@fgzhFeh0R4BeRpBeg0R4CeRpglh0R4AeBtilg0R4gl?BeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "E",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "..........",
+      "......JJJI",
+      "..LL..ZZJI",
+      "LOOL...ZZI",
+      "LOOLSS.ZZI",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      "......JJJI",
+      "..LL..ZZJI",
+      ".OOL...ZZI",
+      ".OOLSS...I",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@lgi0whBehlBeBtg0whglRpglCeBtwhglRpglR4AeBt?whhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "ILLL......",
+      "ILSS..JJ..",
+      "ISS...JOOJ",
+      "ISS.ZZJOOJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@fgwhilFewhglR4Beh0BewhR4Ceg0Rpg0whR4AeBtg0?Rpg0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "F",
+     "bag2_orders_reaching_tst_of_5040": 3360,
+     "rows": [
+      "OO........",
+      "OO.......I",
+      "LL.J..ZZ.I",
+      "LL.J...ZZI",
+      "LLJJSS.ZZI",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "OO........",
+      "OO.......I",
+      "LL.J..ZZ.I",
+      ".L.J...ZZI",
+      ".LJJSS...I",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@VgRpHeRpGewhhlAeg0BeBtAewhhlAeg0CeBtwhhlh0?R4AeBtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "........OO",
+      "I.......OO",
+      "I.SS..L.JJ",
+      "ISS...L.JJ",
+      "ISS.ZZLLJJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@dgRpwhGeRpwhAeR4BeglAeh0whR4CeglAeh0whR4Ae?Bthlh0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "G",
+     "bag2_orders_reaching_tst_of_5040": 1624,
+     "rows": [
+      "......L...",
+      "...I..LZZ.",
+      "...I..LLZZ",
+      "LOOI...JJJ",
+      "LOOISS.ZZJ",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "......L...",
+      "...I..LZZ.",
+      "...I..LLZZ",
+      ".OOI...JJJ",
+      ".OOISS...J",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@bgglFewhBeglBtDewhBehlBtglRpwhCei0glRpwhR4?AeBtg0hlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "...J......",
+      ".SSJ..I...",
+      "SSJJ..I...",
+      "LLL...IOOJ",
+      "LSS.ZZIOOJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@Ygg0GeR4g0BewhCeR4h0BewhCeilCewhRpg0glR4Ae?BtwhRpg0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "H",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "......J...",
+      "...I..JJJ.",
+      "...I..ZZLL",
+      "LOOI...ZZL",
+      "LOOISS.ZZL",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "......J...",
+      "...I..JJJ.",
+      "...I..ZZLL",
+      ".OOI...ZZL",
+      ".OOISS...L",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@bgg0FewhBei0DewhBeBtilRpwhCeBthlRpwhR4AeBt?ilwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "...L......",
+      ".LLL..I...",
+      "JJSS..I...",
+      "JSS...IOOJ",
+      "JSS.ZZIOOJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@YgglGeilBewhCeh0R4BewhCeg0R4CewhRph0R4AeBt?whRpg0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "I",
+     "bag2_orders_reaching_tst_of_5040": 2184,
+     "rows": [
+      "........JJ",
+      "........JI",
+      "..LL..ZZJI",
+      "LOOL...ZZI",
+      "LOOLSS.ZZI",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "........JJ",
+      "........JI",
+      "..LL..ZZJI",
+      ".OOL...ZZI",
+      ".OOLSS...I",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@dgh0Heg0whBehlBeBtg0whglRpglCeBtwhglRpglR4?AeBtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "LL........",
+      "IL........",
+      "ILSS..JJ..",
+      "ISS...JOOJ",
+      "ISS.ZZJOOJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@VghlHewhglHewhglR4Beh0BewhR4Ceg0Rpg0whR4Ae?Btg0Rpg0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "J",
+     "bag2_orders_reaching_tst_of_5040": 2304,
+     "rows": [
+      "..........",
+      "..OO......",
+      "ZZOO..IIII",
+      "LZZL...JJJ",
+      "LLLLSS.ZZJ",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      "..OO......",
+      "ZZOO..IIII",
+      ".ZZL...JJJ",
+      ".LLLSS...J",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@hgRpFeBtRpBezhglBtglCei0jlR4AeBtg0hlwwR4Be?g0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "......OO..",
+      "IIII..OOSS",
+      "LLL...JSSJ",
+      "LSS.ZZJJJJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@lgRpBezhBeRpR4ilCeg0R4g0glR4AeBtj0R4glBeBt?wwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "K",
+     "bag2_orders_reaching_tst_of_5040": 2352,
+     "rows": [
+      "..........",
+      "J..I......",
+      "JJJI..ZZLL",
+      "LOOI...ZZL",
+      "LOOISS.ZZL",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "..........",
+      "J..I......",
+      "JJJI..ZZLL",
+      ".OOI...ZZL",
+      ".OOISS...L",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@fgg0BewhFei0whBeBtilRpwhCeBthlRpwhR4AeBtil?wwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      "..........",
+      "......I..L",
+      "JJSS..ILLL",
+      "JSS...IOOJ",
+      "JSS.ZZIOOJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@lgwhBeglh0R4Bewhilg0R4CewhRph0R4AeBtwhRpg0?R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    },
+    {
+     "label": "L",
+     "bag2_orders_reaching_tst_of_5040": 2856,
+     "rows": [
+      "L.........",
+      "L........I",
+      "LLOO..ZZ.I",
+      "LJOO...ZZI",
+      "LJJJSS.ZZI",
+      "LLTSS..JZZ",
+      "OOTTSS.JJJ",
+      "OOTSS.IIII"
+     ],
+     "bag2_rows": [
+      "L.........",
+      "L........I",
+      "LLOO..ZZ.I",
+      ".JOO...ZZI",
+      ".JJJSS...I",
+      "...SS.....",
+      "..........",
+      ".........."
+     ],
+     "tst": [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "fumen": "v115@VgglIeglHewhhlRpBeBtAewhglg0RpCeBtwhgli0R4?AeBtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH",
+     "mirror_rows": [
+      ".........J",
+      "I........J",
+      "I.SS..OOJJ",
+      "ISS...OOLJ",
+      "ISS.ZZLLLJ",
+      "SSL..ZZTJJ",
+      "LLL.ZZTTOO",
+      "IIII.ZZTOO"
+     ],
+     "mirror_fumen": "v115@egg0whHeg0whAeR4BeRph0whR4CeRpglg0whR4AeBt?ilg0R4glBeBtwwh0ilAeBtxwRpzhAeBtwwRpJeAgH"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+# ツクヨミ砲 1〜5 号と基準 3 つの定義。
+# 盤面は上が上(8 段、左端が 1 列目)。大文字 = 1 巡目のミノ、小文字 = 2 巡目のミノ、* = TST の T が入るマス、. = 空き。
+# 1 巡目が 6 個の砲は、残りの 1 個をホールドに入れて 2 巡目へ持ち越す(hold の行)。左右反転も同じ砲として使える。
+# 置き方の条件(組める 2 巡目の並びの数)は 5040 通りのうちの数。
+
+== ツクヨミ砲 1 号 (g_0_10858)
+bag1:
+  ..........
+  ..........
+  ..........
+  ..........
+  .IIII.ZZ..
+  .SST..JZZ.
+  SSLTT.JOO.
+  LLLT.JJOO.
+fumen v115@+gzhAeBtCeR4wwBeg0BtAeR4glxwAeg0RpAeilwwAe?h0RpKeAgH
+route - (組める 2 巡目の並び 1392 / 5040、ハードドロップだけで 1392 / 5040):
+  ..........
+  .s...lll..
+  .ss..loo.z
+  jjs...oozz
+  jIIII*ZZzi
+  jSST**JZZi
+  SSLTT*JOOi
+  LLLT.JJOOi
+fumen v115@ggQ4CeilCeR4BeglRpAeAth0Q4CeRpBtg0zhAeCtwh?g0R4wwBeg0BtwhR4glxwAeg0RpwhilwwAeh0RpwhJeAgH
+
+== ツクヨミ砲 2 号 (h_42_149)
+hold L
+bag1:
+  ..........
+  ..........
+  ......ZZ..
+  .......ZZ.
+  I......OO.
+  I...T..OOJ
+  I...TT.SSJ
+  I...T.SSJJ
+fumen v115@vgBtIeBtAewhFeRpAewhCewwBeRpg0whCexwAeR4g0?whCewwAeR4h0JeAgH
+route A (組める 2 巡目の並び 1680 / 5040、ハードドロップだけで 1008 / 5040):
+  ......oo..
+  ...j..oo.i
+  ...j..ZZ.i
+  zzjj...ZZi
+  Izzlll*OOi
+  IlslT**OOJ
+  IlssTT*SSJ
+  IllsT.SSJJ
+fumen v115@bgRpEeg0BeRpAewhCeg0BeBtAewhBth0CeBtxhBtil?AeRpxhglQ4glwwBeRpg0whglR4xwAeR4g0whhlQ4wwAeR4h?0JeAgH
+route B (組める 2 巡目の並び 1064 / 5040、ハードドロップだけで 632 / 5040):
+  ........jj
+  ........ji
+  ..oo..ZZji
+  zzoo...ZZi
+  Izzlll*OOi
+  IlslT**OOJ
+  IlssTT*SSJ
+  IllsT.SSJJ
+fumen v115@dgh0Heg0whBeRpBeBtg0whBtRpCeBtxhBtilAeRpxh?glQ4glwwBeRpg0whglR4xwAeR4g0whhlQ4wwAeR4h0JeAgH
+route C (組める 2 巡目の並び 1680 / 5040、ハードドロップだけで 1008 / 5040):
+  ..........
+  ......jjji
+  ..oo..ZZji
+  zzoo...ZZi
+  Izzlll*OOi
+  IlslT**OOJ
+  IlssTT*SSJ
+  IllsT.SSJJ
+fumen v115@lgi0whBeRpBeBtg0whBtRpCeBtxhBtilAeRpxhglQ4?glwwBeRpg0whglR4xwAeR4g0whhlQ4wwAeR4h0JeAgH
+route D (組める 2 巡目の並び 1624 / 5040、ハードドロップだけで 1176 / 5040):
+  ........jj
+  ........ji
+  s..z..ZZji
+  sszz...ZZi
+  Iszlll*OOi
+  IoolT**OOJ
+  IoolTT*SSJ
+  IlllT.SSJJ
+fumen v115@dgh0Heg0whQ4BeAtBeBtg0whR4BtCeBtxhQ4AtilAe?RpxhRpglwwBeRpg0whRpglxwAeR4g0whilwwAeR4h0JeAgH
+route E (組める 2 巡目の並び 1008 / 5040、ハードドロップだけで 636 / 5040):
+  ..........
+  ......iiii
+  s..z..ZZll
+  sszz...ZZl
+  Iszlll*OOl
+  IjjlT**OOJ
+  IjooTT*SSJ
+  IjooT.SSJJ
+fumen v115@lgzhQ4BeAtBeBthlR4BtCeBtglwhQ4AtilAeRpglwh?h0glwwBeRpg0whg0RpxwAeR4g0whg0RpwwAeR4h0JeAgH
+route F (組める 2 巡目の並び 2520 / 5040、ハードドロップだけで 1848 / 5040):
+  ..........
+  ......jjji
+  s..z..ZZji
+  sszz...ZZi
+  Iszlll*OOi
+  IoolT**OOJ
+  IoolTT*SSJ
+  IlllT.SSJJ
+fumen v115@lgi0whQ4BeAtBeBtg0whR4BtCeBtxhQ4AtilAeRpxh?RpglwwBeRpg0whRpglxwAeR4g0whilwwAeR4h0JeAgH
+route G (組める 2 巡目の並び 336 / 5040、ハードドロップだけで 84 / 5040):
+  ..l.......
+  ..l......i
+  ooll..ZZ.i
+  ooss...ZZi
+  Isslll*OOi
+  IzzlT**OOJ
+  IjzzTT*SSJ
+  IjjjT.SSJJ
+fumen v115@XgglIeglFewhRphlBeBtAewhRpR4CeBtxhR4ilAeRp?xhBtglwwBeRpg0whg0BtxwAeR4g0whi0wwAeR4h0JeAgH
+route H (組める 2 巡目の並び 1288 / 5040、ハードドロップだけで 616 / 5040):
+  ..l.......
+  ..l......i
+  ooll..ZZ.i
+  oozj...ZZi
+  Izzjjj*OOi
+  IzssT**OOJ
+  IsslTT*SSJ
+  IlllT.SSJJ
+fumen v115@XgglIeglFewhRphlBeBtAewhRpAtg0CeBtxhBti0Ae?RpxhAtR4wwBeRpg0whR4glxwAeR4g0whilwwAeR4h0JeAgH
+route I (組める 2 巡目の並び 1064 / 5040、ハードドロップだけで 616 / 5040):
+  ..j.......
+  ..j......i
+  sjjz..ZZ.i
+  sszz...ZZi
+  Iszlll*OOi
+  IoolT**OOJ
+  IoolTT*SSJ
+  IlllT.SSJJ
+fumen v115@Xgg0Ieg0FewhQ4h0AtBeBtAewhR4BtCeBtxhQ4Atil?AeRpxhRpglwwBeRpg0whRpglxwAeR4g0whilwwAeR4h0JeA?gH
+route J (組める 2 巡目の並び 236 / 5040、ハードドロップだけで 136 / 5040):
+  ..........
+  .ss.......
+  ssoo..ZZll
+  lloo...ZZl
+  Iliiii*OOl
+  IlzjT**OOJ
+  IzzjTT*SSJ
+  IzjjT.SSJJ
+fumen v115@ggR4GeR4RpBeBtjlRpCeBtglwhglzhAeRpglwhglAt?g0wwBeRpg0whBtg0xwAeR4g0whAth0wwAeR4h0JeAgH
+route K (組める 2 巡目の並び 736 / 5040、ハードドロップだけで 192 / 5040):
+  ..........
+  .zs.......
+  zzss..ZZll
+  zjjs...ZZl
+  Ijiiii*OOl
+  IjllT**OOJ
+  IoolTT*SSJ
+  IoolT.SSJJ
+fumen v115@ggAtQ4GeBtR4BeBthlAth0Q4CeBtglwhg0zhAeRpgl?whg0hlwwBeRpg0whRpglxwAeR4g0whRpglwwAeR4h0JeAgH
+route L (組める 2 巡目の並び 672 / 5040、ハードドロップだけで 364 / 5040):
+  i.........
+  i.s.......
+  i.ss..ZZll
+  ioos...ZZl
+  Ioolll*OOl
+  IzzlT**OOJ
+  IjzzTT*SSJ
+  IjjjT.SSJJ
+fumen v115@VgwhIewhAeQ4GewhAeR4BeBthlwhRpQ4CeBtglwhRp?ilAeRpglwhBtglwwBeRpg0whg0BtxwAeR4g0whi0wwAeR4h?0JeAgH
+
+== ツクヨミ砲 3 号 (h_29_337)
+hold J
+bag1:
+  ..........
+  ..........
+  ..........
+  ......Z...
+  .....ZZSS.
+  ...T.ZSSL.
+  ..TTOOLLL.
+  ...TOOIIII
+fumen v115@5gAtHeBtR4DewwAeAtR4glCexwRpilDewwRpzhJeAg?H
+route A (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 2184 / 5040):
+  .......s..
+  .......ss.
+  jj..oozzs.
+  j...ooZzzi
+  j*jjjZZSSi
+  l**TjZSSLi
+  l*TTOOLLLi
+  ll.TOOIIII
+fumen v115@cgQ4IeR4Aeh0BeRpBtQ4Aeg0CeRpCtwhg0Aei0BtR4?whglBewwg0AtR4glwhglAexwRpilwhhlAewwRpzhJeAgH
+route B (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 848 / 5040):
+  ..........
+  .....zz...
+  jj..oozzss
+  j...ooZssi
+  j*jjjZZSSi
+  l**TjZSSLi
+  l*TTOOLLLi
+  ll.TOOIIII
+fumen v115@kgBtCeh0BeRpBtR4g0CeRpAtR4whg0Aei0BtR4whgl?Bewwg0AtR4glwhglAexwRpilwhhlAewwRpzhJeAgH
+route C (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 2184 / 5040):
+  ..........
+  ......s..z
+  jj..oosszz
+  j...ooZszi
+  j*jjjZZSSi
+  l**TjZSSLi
+  l*TTOOLLLi
+  ll.TOOIIII
+fumen v115@lgQ4BeAth0BeRpR4Btg0CeRpAtQ4Atwhg0Aei0BtR4?whglBewwg0AtR4glwhglAexwRpilwhhlAewwRpzhJeAgH
+
+== ツクヨミ砲 4 号 (g_0_11278)
+hold L
+bag1:
+  ..........
+  ..........
+  ..........
+  ..........
+  ..........
+  .ZOOS.T..J
+  ZZOOSSTT.J
+  ZIIIIST.JJ
+fumen v115@IhAtRpQ4AewwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0Je?AgH
+route A (組める 2 巡目の並び 2258 / 5040、ハードドロップだけで 1176 / 5040):
+  ........jj
+  ........ji
+  .ss.oo..ji
+  sszzoo...i
+  lllzzlll*i
+  lZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@dgh0Heg0whAeR4AeRpBeg0whR4BtRpCewhilBtilAe?whglAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH
+route B (組める 2 巡目の並び 3528 / 5040、ハードドロップだけで 1764 / 5040):
+  ........oo
+  ........oo
+  i..ssz..ll
+  ijsszz...l
+  ijjjzlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@dgRpHeRpwhBeR4AtBehlwhg0R4BtCeglwhi0AtilAe?glwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH
+route C (組める 2 巡目の並び 1904 / 5040、ハードドロップだけで 1008 / 5040):
+  ...oo.....
+  ...oo.....
+  i..ssz..ll
+  ijsszz...l
+  ijjjzlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@YgRpHeRpEewhBeR4AtBehlwhg0R4BtCeglwhi0Atil?AeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeA?gH
+route D (組める 2 巡目の並び 3360 / 5040、ハードドロップだけで 2320 / 5040):
+  ........jj
+  ........ji
+  oos..z..ji
+  oosszz...i
+  lllszlll*i
+  lZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@dgh0Heg0whRpQ4BeAtBeg0whRpR4BtCewhilQ4Atil?AewhglAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeA?gH
+route E (組める 2 巡目の並び 1232 / 5040、ハードドロップだけで 1008 / 5040):
+  ..........
+  ...zz.....
+  ijjjzz..ll
+  ioojss...l
+  ioosslll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@igBtEewhi0BtBehlwhRpg0R4CeglwhRpR4ilAeglwh?AtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH
+route F (組める 2 巡目の並び 2436 / 5040、ハードドロップだけで 1344 / 5040):
+  ..........
+  ..ss......
+  issjjz..ll
+  ioojzz...l
+  ioojzlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@hgR4FewhR4h0AtBehlwhRpg0BtCeglwhRpg0AtilAe?glwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH
+route G (組める 2 巡目の並び 2296 / 5040、ハードドロップだけで 1680 / 5040):
+  ..s.......
+  ..ss......
+  ijjs.z..ll
+  ijoozz...l
+  ijoozlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@XgQ4IeR4Fewhh0Q4AeAtBehlwhg0RpBtCeglwhg0Rp?AtilAeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh?0JeAgH
+route H (組める 2 巡目の並び 1624 / 5040、ハードドロップだけで 1008 / 5040):
+  ..........
+  .oo.......
+  ioossz..ll
+  ijsszz...l
+  ijjjzlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@ggRpGewhRpR4AtBehlwhg0R4BtCeglwhi0AtilAegl?whAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0JeAgH
+route I (組める 2 巡目の並び 2320 / 5040、ハードドロップだけで 1624 / 5040):
+  i.........
+  i...s.....
+  i.jjss..ll
+  izjoos...l
+  zzjoolll*l
+  zZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@VgwhIewhCeQ4EewhAeh0R4BehlwhAtg0RpQ4CeglBt?g0RpilAeglBtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh?0JeAgH
+route J (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1624 / 5040):
+  i.........
+  i.s.......
+  i.ssoo..ll
+  izjsoo...l
+  zzjjjlll*l
+  zZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@VgwhIewhAeQ4GewhAeR4RpBehlwhAtg0Q4RpCeglBt?i0ilAeglBtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0J?eAgH
+route K (組める 2 巡目の並び 2048 / 5040、ハードドロップだけで 1624 / 5040):
+  s.........
+  ss........
+  is.jjz..ll
+  ioojzz...l
+  ioojzlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@VgQ4IeR4HewhQ4Aeh0AtBehlwhRpg0BtCeglwhRpg0?AtilAeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh?0JeAgH
+route L (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1848 / 5040):
+  s.........
+  ss........
+  isoo.z..ll
+  ijoozz...l
+  ijjjzlll*l
+  iZOOSlT**J
+  ZZOOSSTT*J
+  ZIIIIST.JJ
+fumen v115@VgQ4IeR4HewhQ4RpAeAtBehlwhg0RpBtCeglwhi0At?ilAeglwhAtRpQ4glwwBeg0BtRpR4xwAeg0AtzhQ4wwAeh0J?eAgH
+
+== ツクヨミ砲 5 号 (g_0_13863)
+bag1:
+  ..........
+  ..........
+  ..........
+  ........Z.
+  I..JJJ.ZZ.
+  I...TJ.ZSS
+  I..TTOOSSL
+  I...TOOLLL
+fumen v115@7gAtAewhBei0AeBtAewhCewwg0AeAtR4whBexwRpR4?glwhCewwRpilJeAgH
+route - (組める 2 巡目の並び 1064 / 5040、ハードドロップだけで 1064 / 5040):
+  ..........
+  .oo...z..i
+  soo..zz..i
+  ss...zjjZi
+  Is*JJJjZZi
+  Il**TJjZSS
+  Il*TTOOSSL
+  Ill.TOOLLL
+fumen v115@ggRpCeAtBewhQ4RpBeBtBewhR4CeAth0AtxhQ4Aej0?BtxhglBewwh0AtR4whglAexwRpR4glwhhlAewwRpilJeAgH
+
+== 迷走砲(Z ホールドの形) (g_0_10781)
+hold Z
+bag1:
+  ..........
+  ..........
+  ..........
+  ..........
+  I.........
+  ILS.T..J..
+  ILSSTT.JOO
+  ILLST.JJOO
+fumen v115@9gwhIewhglQ4AewwBeg0BewhglR4xwAeg0RpwhhlQ4?wwAeh0RpJeAgH
+route A (組める 2 巡目の並び 3360 / 5040、ハードドロップだけで 2184 / 5040):
+  ..........
+  ......ooji
+  s..z..ooji
+  sszz...jji
+  Iszlll*zzi
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@lgRpg0whQ4BeAtBeRpg0whR4BtCeh0xhQ4AtilAeBt?xhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH
+route B (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1200 / 5040):
+  ........jj
+  ..s.....ji
+  ..ss..zzji
+  .oos...zzi
+  Ioolll*zzi
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@dgh0BeQ4Eeg0whBeR4BeBtg0whAeRpQ4CeBtxhRpil?AeBtxhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0R?pJeAgH
+route C (組める 2 巡目の並び 1512 / 5040、ハードドロップだけで 416 / 5040):
+  ..........
+  .zz.......
+  oozz..iiii
+  ooss...jjj
+  Isslll*zzj
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggBtGeRpBtBezhRpR4Cei0whR4ilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route D (組める 2 巡目の並び 1776 / 5040、ハードドロップだけで 860 / 5040):
+  ..........
+  .oo.......
+  sooz..iiii
+  sszz...jjj
+  Iszlll*zzj
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggRpGeQ4RpAtBezhR4BtCei0whQ4AtilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route E (組める 2 巡目の並び 2160 / 5040、ハードドロップだけで 704 / 5040):
+  ..........
+  .ss.......
+  ssoo..iiii
+  zzoo...jjj
+  Izzlll*zzj
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggR4GeR4RpBezhBtRpCei0whBtilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route F (組める 2 巡目の並び 1856 / 5040、ハードドロップだけで 1176 / 5040):
+  ..........
+  .zs.......
+  zzss..iiii
+  zoos...jjj
+  Ioolll*zzj
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggAtQ4GeBtR4BezhAtRpQ4Cei0whRpilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route G (組める 2 巡目の並び 3360 / 5040、ハードドロップだけで 1064 / 5040):
+  ..z.......
+  .zz.......
+  .zoo..jjji
+  zzoo...sji
+  Izzlll*ssi
+  ILSlT**Jsi
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@XgAtHeBtHeAtRpBei0whBtRpCeQ4g0xhBtilAeR4xh?glQ4glwwBeg0Q4xhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route H (組める 2 巡目の並び 1548 / 5040、ハードドロップだけで 930 / 5040):
+  .........i
+  ...j...ssi
+  ...j..sszi
+  zzjj...zzi
+  Izzlll*zoo
+  ILSlT**Joo
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@egwhCeg0CeR4whCeg0BeR4AtwhBth0CeBtxhBtilAe?AtRpwhglQ4glwwBeg0RpwhglR4xwAeg0RpwhhlQ4wwAeh0R?pJeAgH
+route I (組める 2 巡目の並び 1680 / 5040、ハードドロップだけで 1064 / 5040):
+  ........oo
+  ........oo
+  s..z..iiii
+  sszz...jjj
+  Iszlll*zzj
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@dgRpHeRpQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0wh?glQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route J (組める 2 巡目の並び 1680 / 5040、ハードドロップだけで 1064 / 5040):
+  ......oo..
+  ......oo..
+  s..z..iiii
+  sszz...jjj
+  Iszlll*zzj
+  ILSlT**Jzz
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@bgRpHeRpBeQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0?whglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH
+route K (組める 2 巡目の並び 1184 / 5040、ハードドロップだけで 322 / 5040):
+  ..........
+  zz........
+  szzz..iiii
+  sszz...ooj
+  Iszlll*ooj
+  ILSlT**Jjj
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@fgBtHeQ4CtBezhR4BtCeRpg0whQ4AtilAeRpg0whgl?Q4glwwBei0whglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+
+== 迷走砲(公表の 7 個の形) (g_0_10255)
+bag1:
+  ..........
+  ..........
+  ..........
+  ..........
+  I......ZZ.
+  ILS.T..JZZ
+  ILSSTT.JOO
+  ILLST.JJOO
+fumen v115@9gwhFeBtAewhglQ4AewwBeg0BtwhglR4xwAeg0Rpwh?hlQ4wwAeh0RpJeAgH
+route A (組める 2 巡目の並び 3360 / 5040、ハードドロップだけで 2184 / 5040):
+  ..........
+  ......ooji
+  s..z..ooji
+  sszz...jji
+  Iszlll*ZZi
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@lgRpg0whQ4BeAtBeRpg0whR4BtCeh0xhQ4AtilAeBt?xhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH
+route B (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1200 / 5040):
+  ........jj
+  ..s.....ji
+  ..ss..zzji
+  .oos...zzi
+  Ioolll*ZZi
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@dgh0BeQ4Eeg0whBeR4BeBtg0whAeRpQ4CeBtxhRpil?AeBtxhglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0R?pJeAgH
+route C (組める 2 巡目の並び 1512 / 5040、ハードドロップだけで 416 / 5040):
+  ..........
+  .zz.......
+  oozz..iiii
+  ooss...jjj
+  Isslll*ZZj
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggBtGeRpBtBezhRpR4Cei0whR4ilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route D (組める 2 巡目の並び 1744 / 5040、ハードドロップだけで 848 / 5040):
+  ..........
+  .oo.......
+  sooz..iiii
+  sszz...jjj
+  Iszlll*ZZj
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggRpGeQ4RpAtBezhR4BtCei0whQ4AtilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route E (組める 2 巡目の並び 1840 / 5040、ハードドロップだけで 632 / 5040):
+  ..........
+  .ss.......
+  ssoo..iiii
+  zzoo...jjj
+  Izzlll*ZZj
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggR4GeR4RpBezhBtRpCei0whBtilAeBtg0whglQ4gl?wwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route F (組める 2 巡目の並び 1856 / 5040、ハードドロップだけで 1176 / 5040):
+  ..........
+  .zs.......
+  zzss..iiii
+  zoos...jjj
+  Ioolll*ZZj
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@ggAtQ4GeBtR4BezhAtRpQ4Cei0whRpilAeBtg0whgl?Q4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route G (組める 2 巡目の並び 1680 / 5040、ハードドロップだけで 1064 / 5040):
+  ........oo
+  ........oo
+  s..z..iiii
+  sszz...jjj
+  Iszlll*ZZj
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@dgRpHeRpQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0wh?glQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeAgH
+route H (組める 2 巡目の並び 1680 / 5040、ハードドロップだけで 1064 / 5040):
+  ......oo..
+  ......oo..
+  s..z..iiii
+  sszz...jjj
+  Iszlll*ZZj
+  ILSlT**JZZ
+  ILSSTT*JOO
+  ILLST.JJOO
+fumen v115@bgRpHeRpBeQ4BeAtBezhR4BtCei0whQ4AtilAeBtg0?whglQ4glwwBeg0BtwhglR4xwAeg0RpwhhlQ4wwAeh0RpJeA?gH
+
+== はちみつ砲 (g_0_3725)
+bag1:
+  ..........
+  ..........
+  ..........
+  L.........
+  L......ZZ.
+  LLT....JZZ
+  OOTTSS.JJJ
+  OOTSS.IIII
+fumen v115@zgglIeglFeBtAehlwwDeg0BtRpxwR4Aei0RpwwR4Ae?zhJeAgH
+route A (組める 2 巡目の並び 1744 / 5040、ハードドロップだけで 848 / 5040):
+  ..........
+  .zz.......
+  llzz..iiii
+  Lloo...jjj
+  Llooss*ZZj
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@ggBtGehlBtBezhhlRpCei0hlRpR4AeBtg0hlwwR4Be?g0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route B (組める 2 巡目の並び 1184 / 5040、ハードドロップだけで 632 / 5040):
+  ..z.......
+  .zz.......
+  .zll..iiii
+  Lool...jjj
+  Loolss*ZZj
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@XgAtHeBtHeAthlBezhglRpglCei0glRpglR4AeBtg0?hlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route C (組める 2 巡目の並び 2506 / 5040、ハードドロップだけで 1064 / 5040):
+  ..........
+  ......llli
+  ..zj..looi
+  Lzzj...ooi
+  Lzjjss*ZZi
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@lgilwhBeAtg0BeglRpwhglBtg0CeRpwhglAth0R4Ae?BtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route D (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 504 / 5040):
+  ..........
+  ......iiii
+  ..oo..zzll
+  Ljoo...zzl
+  Ljjjss*ZZl
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@lgzhBeRpBeBtilg0RpCeBthli0R4AeBtilwwR4Beg0?BtRpxwR4Aei0RpwwR4AezhJeAgH
+route E (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1624 / 5040):
+  ..........
+  ......jjji
+  ..ll..zzji
+  Lool...zzi
+  Loolss*ZZi
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@lgi0whBehlBeBtg0whglRpglCeBtwhglRpglR4AeBt?whhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route F (組める 2 巡目の並び 3360 / 5040、ハードドロップだけで 2184 / 5040):
+  oo........
+  oo.......i
+  ll.j..zz.i
+  Ll.j...zzi
+  Lljjss*ZZi
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@VgRpHeRpGewhhlAeg0BeBtAewhhlAeg0CeBtwhhlh0?R4AeBtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route G (組める 2 巡目の並び 1624 / 5040、ハードドロップだけで 1064 / 5040):
+  ......l...
+  ...i..lzz.
+  ...i..llzz
+  Looi...jjj
+  Looiss*ZZj
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@bgglFewhBeglBtDewhBehlBtglRpwhCei0glRpwhR4?AeBtg0hlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route H (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1064 / 5040):
+  ......j...
+  ...i..jjj.
+  ...i..zzll
+  Looi...zzl
+  Looiss*ZZl
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@bgg0FewhBei0DewhBeBtilRpwhCeBthlRpwhR4AeBt?ilwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route I (組める 2 巡目の並び 2184 / 5040、ハードドロップだけで 1200 / 5040):
+  ........jj
+  ........ji
+  ..ll..zzji
+  Lool...zzi
+  Loolss*ZZi
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@dgh0Heg0whBehlBeBtg0whglRpglCeBtwhglRpglR4?AeBtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route J (組める 2 巡目の並び 2304 / 5040、ハードドロップだけで 416 / 5040):
+  ..........
+  ..oo......
+  zzoo..iiii
+  Lzzl...jjj
+  Llllss*ZZj
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@hgRpFeBtRpBezhglBtglCei0jlR4AeBtg0hlwwR4Be?g0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route K (組める 2 巡目の並び 2352 / 5040、ハードドロップだけで 1392 / 5040):
+  ..........
+  j..i......
+  jjji..zzll
+  Looi...zzl
+  Looiss*ZZl
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@fgg0BewhFei0whBeBtilRpwhCeBthlRpwhR4AeBtil?wwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
+route L (組める 2 巡目の並び 2856 / 5040、ハードドロップだけで 1008 / 5040):
+  l.........
+  l........i
+  lloo..zz.i
+  Ljoo...zzi
+  Ljjjss*ZZi
+  LLTss**JZZ
+  OOTTSS*JJJ
+  OOTSS.IIII
+fumen v115@VgglIeglHewhhlRpBeBtAewhglg0RpCeBtwhgli0R4?AeBtwhhlwwR4Beg0BtRpxwR4Aei0RpwwR4AezhJeAgH
